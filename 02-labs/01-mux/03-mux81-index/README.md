@@ -1,0 +1,29 @@
+# 1.3　八选一选择器 · 数据选择
+
+[第 1 次完整教程](../README.md) · [同次课件](../../../01-courseware/01-二选一选择器.pdf) · [安装与仿真](../../../00-start/) · [上板说明](../../../03-board/01-mux/)
+
+**选做 · Verilog**　顶层 `mux8_80102`，器件 `EP4CE55F23C8`。
+
+1. 把整个工程目录复制到简短的英文路径。用 `File → Open Project` 打开 [mux8_80102.qpf](mux8_80102.qpf)，查看[顶层设计](mux8_80102.v)和[工程设置](mux8_80102.qsf)。
+2. 给 d0 至 d7 固定赋值 10H 至 17H。先选中其中一路，再读 y。
+3. 执行 `Processing → Start Compilation`。完成后打开 [waveform.vwf](waveform.vwf)，选 `Simulation → Run Functional Simulation`。
+4. 每 200 ns 让 sel 加 1。把 sel 和 y 改为十六进制显示。
+
+## 连续编号方便发现接反
+
+![连续编号方便发现接反](wave.svg)
+
+1050 ns 时 sel=5，d5 与 y 均为 15H。选择码每次增加 1，输出也增加 1。
+
+[输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#1_3)
+
+<details>
+<summary>验收自测　只交换 d1 和 d2 的输入值，预测哪两个时间段的 y 会互换。</summary>
+
+sel=1 和 2 的区间会互换，即 200–400 ns 与 400–600 ns。其余六路不受影响。
+
+</details>
+
+## 上板前
+
+请到 [mux8_8_board0102 对应的板级工程](../../../03-board/01-mux/) 选择 Revision `mux8_8_board0102`，再核对[引脚表](../../../03-board/01-mux/pins.csv)。先读本目录的仿真波形，下载时使用板级工程重新编译得到的 SOF。

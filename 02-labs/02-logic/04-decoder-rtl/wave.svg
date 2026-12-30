@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="260" viewBox="0 0 1160 260" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">2.4 · 用移位得到独热码</title>
+<desc id="chart-desc">四个区间的 f 依次为 1、2、4、8。450 ns 时 ba=2，f=0100₂。</desc>
+<rect x="0.0" y="0.0" width="1160.0" height="260.0" rx="0" fill="#fdfefe"/>
+<rect x="0.0" y="0.0" width="1160.0" height="59.0" rx="0" fill="#112c41"/>
+<rect x="19.0" y="13.0" width="82.0" height="33.0" rx="7" fill="#204459"/>
+<text x="60.0" y="36.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#88e3cf" text-anchor="middle">02.04</text>
+<text x="118.0" y="39.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="23" font-weight="600" fill="#f8fcff" text-anchor="start">用移位得到独热码</text>
+<text x="1138.0" y="37.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="500" fill="#d2e1e8" text-anchor="end">时间 / ns     0 – 800</text>
+<rect x="0.0" y="59.0" width="1160.0" height="45.0" rx="0" fill="#edf3f7"/>
+<text x="24.0" y="88.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="600" fill="#506b80" text-anchor="start">信号</text>
+<text x="1088.0" y="88.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="700" fill="#a34c0d" text-anchor="middle">450 ns</text>
+<rect x="0.0" y="157.0" width="1160.0" height="53.0" rx="0" fill="#f5f8fb"/>
+<line x1="164.00" y1="104.00" x2="164.00" y2="210.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="164.0" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">0</text>
+<line x1="270.50" y1="104.00" x2="270.50" y2="210.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="270.5" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">100</text>
+<line x1="377.00" y1="104.00" x2="377.00" y2="210.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="377.0" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">200</text>
+<line x1="483.50" y1="104.00" x2="483.50" y2="210.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="483.5" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">300</text>
+<line x1="590.00" y1="104.00" x2="590.00" y2="210.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="590.0" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">400</text>
+<line x1="696.50" y1="104.00" x2="696.50" y2="210.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="696.5" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">500</text>
+<line x1="803.00" y1="104.00" x2="803.00" y2="210.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="803.0" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">600</text>
+<line x1="909.50" y1="104.00" x2="909.50" y2="210.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="909.5" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">700</text>
+<line x1="1016.00" y1="104.00" x2="1016.00" y2="210.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="1016.0" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">800</text>
+<rect x="18.0" y="121.0" width="4.0" height="19.0" rx="2" fill="#405bc3"/>
+<text x="31.0" y="136.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">ba</text>
+<polygon points="164.00,130.50 169.00,116.50 372.00,116.50 377.00,130.50 372.00,144.50 169.00,144.50" stroke="#405bc3" stroke-width="1.7" fill="#e8edfc"/>
+<text x="270.5" y="136.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#405bc3" text-anchor="middle">0</text>
+<polygon points="377.00,130.50 382.00,116.50 585.00,116.50 590.00,130.50 585.00,144.50 382.00,144.50" stroke="#405bc3" stroke-width="1.7" fill="#e8edfc"/>
+<text x="483.5" y="136.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#405bc3" text-anchor="middle">1</text>
+<polygon points="590.00,130.50 595.00,116.50 798.00,116.50 803.00,130.50 798.00,144.50 595.00,144.50" stroke="#405bc3" stroke-width="1.7" fill="#e8edfc"/>
+<text x="696.5" y="136.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#405bc3" text-anchor="middle">2</text>
+<polygon points="803.00,130.50 808.00,116.50 1011.00,116.50 1016.00,130.50 1011.00,144.50 808.00,144.50" stroke="#405bc3" stroke-width="1.7" fill="#e8edfc"/>
+<text x="909.5" y="136.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#405bc3" text-anchor="middle">3</text>
+<text x="1088.0" y="137.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#405bc3" text-anchor="middle">2</text>
+<rect x="18.0" y="174.0" width="4.0" height="19.0" rx="2" fill="#087c6c"/>
+<text x="31.0" y="189.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">f</text>
+<polygon points="164.00,183.50 169.00,169.50 372.00,169.50 377.00,183.50 372.00,197.50 169.00,197.50" stroke="#087c6c" stroke-width="1.7" fill="#ddf5ef"/>
+<text x="270.5" y="189.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#087c6c" text-anchor="middle">1</text>
+<polygon points="377.00,183.50 382.00,169.50 585.00,169.50 590.00,183.50 585.00,197.50 382.00,197.50" stroke="#087c6c" stroke-width="1.7" fill="#ddf5ef"/>
+<text x="483.5" y="189.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#087c6c" text-anchor="middle">2</text>
+<polygon points="590.00,183.50 595.00,169.50 798.00,169.50 803.00,183.50 798.00,197.50 595.00,197.50" stroke="#087c6c" stroke-width="1.7" fill="#ddf5ef"/>
+<text x="696.5" y="189.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#087c6c" text-anchor="middle">4</text>
+<polygon points="803.00,183.50 808.00,169.50 1011.00,169.50 1016.00,183.50 1011.00,197.50 808.00,197.50" stroke="#087c6c" stroke-width="1.7" fill="#ddf5ef"/>
+<text x="909.5" y="189.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#087c6c" text-anchor="middle">8</text>
+<text x="1088.0" y="190.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#087c6c" text-anchor="middle">4</text>
+<line x1="164.00" y1="104.00" x2="164.00" y2="210.00" stroke="#bacbd6" stroke-width="1" />
+<line x1="1016.00" y1="104.00" x2="1016.00" y2="210.00" stroke="#bacbd6" stroke-width="1" />
+<line x1="643.25" y1="104.00" x2="643.25" y2="210.00" stroke="#d77724" stroke-width="1.6" stroke-dasharray="5 4"/>
+<path d="M637.25 104 h12 l-6 8 z" fill="#d77724"/>
+<line x1="0.00" y1="210.00" x2="1160.00" y2="210.00" stroke="#dce5ec" stroke-width="1" />
+<rect x="24.0" y="230.0" width="13.0" height="8.0" rx="2" fill="#405bc3"/>
+<text x="45.0" y="240.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="start">输入</text>
+<rect x="106.0" y="230.0" width="13.0" height="8.0" rx="2" fill="#087c6c"/>
+<text x="127.0" y="240.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="start">输出</text>
+<rect x="188.0" y="230.0" width="13.0" height="8.0" rx="2" fill="#d77724"/>
+<text x="209.0" y="240.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="start">读数位置</text>
+<text x="1136.0" y="240.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="end">总线用十六进制</text>
+</svg>

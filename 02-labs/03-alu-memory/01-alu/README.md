@@ -1,0 +1,31 @@
+# 3.1　两片 74181 级联的 8 位 ALU
+
+[第 3 次完整教程](../README.md) · [同次课件](../../../01-courseware/03-ALU-ROM-RAM.pdf) · [安装与仿真](../../../00-start/) · [上板说明](../../../03-board/03-alu/)
+
+**必做 · BDF**　顶层 `ALU0102`，器件 `EP4CE55F23C8`。
+
+1. 把整个工程目录复制到简短的英文路径。用 `File → Open Project` 打开 [ALU0102.qpf](ALU0102.qpf)，查看[顶层设计](ALU0102.bdf)和[工程设置](ALU0102.qsf)。
+2. 从低四位的进位输出追到高四位的输入，找出 M、CN 和共用的 S[3..0]。
+3. 执行 `Processing → Start Compilation`。完成后打开 [waveform.vwf](waveform.vwf)，选 `Simulation → Run Functional Simulation`。
+4. 固定 A=01、B=02，S 每 20 ns 加 1。先读 190 ns，再跳到 510 ns 比较同一运算的进位输入。
+
+独立 ALU 与控制器里的 ALU 端口不完全相同。这里对照每个时间窗的 F，判断比较和进位时另外查看该片的接线。
+
+## 两片 74181 如何完成八位加法
+
+![两片 74181 如何完成八位加法](wave.svg)
+
+M=0、S=9 时做加法。190 ns 的 CN=1，F=03。510 ns 的 CN=0，F=04。这里 CN 低有效。
+
+[输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#3_1)
+
+<details>
+<summary>验收自测　在 770 ns 和 870 ns 分别检查异或与按位与。为什么 AEQB 不能当作普通的八位相等判断？</summary>
+
+770 ns 时异或为 03H，870 ns 时按位与为 00H。框图的 AEQB 由两片 74181 的比较相关输出经过 OR2 合成，不能直接按 a==b 使用。
+
+</details>
+
+## 上板前
+
+请到 [ALU0102 对应的板级工程](../../../03-board/03-alu/) 选择 Revision `ALU0102`，再核对[引脚表](../../../03-board/03-alu/pins.csv)。先读本目录的仿真波形，下载时使用板级工程重新编译得到的 SOF。

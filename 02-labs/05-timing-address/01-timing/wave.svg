@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="525" viewBox="0 0 1160 525" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">5.1 · 单步停在一轮，连续模式自动回到 T1</title>
+<desc id="chart-desc">单步时 T4 在 550 ns 结束，此后有空闲区。连续时 1350 ns 进入 T4，1450 ns 立即回到 T1。</desc>
+<rect x="0.0" y="0.0" width="1160.0" height="525.0" rx="0" fill="#fdfefe"/>
+<rect x="0.0" y="0.0" width="1160.0" height="59.0" rx="0" fill="#112c41"/>
+<rect x="19.0" y="13.0" width="82.0" height="33.0" rx="7" fill="#204459"/>
+<text x="60.0" y="36.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#88e3cf" text-anchor="middle">05.01</text>
+<text x="118.0" y="39.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="23" font-weight="600" fill="#f8fcff" text-anchor="start">单步停在一轮，连续模式自动回到 T1</text>
+<text x="1138.0" y="37.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="500" fill="#d2e1e8" text-anchor="end">时间 / ns     0 – 1550</text>
+<rect x="0.0" y="59.0" width="1160.0" height="45.0" rx="0" fill="#edf3f7"/>
+<text x="24.0" y="88.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="600" fill="#506b80" text-anchor="start">信号</text>
+<text x="1088.0" y="88.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="700" fill="#a34c0d" text-anchor="middle">1360 ns</text>
+<rect x="0.0" y="157.0" width="1160.0" height="53.0" rx="0" fill="#f5f8fb"/>
+<rect x="0.0" y="263.0" width="1160.0" height="53.0" rx="0" fill="#f5f8fb"/>
+<rect x="0.0" y="369.0" width="1160.0" height="53.0" rx="0" fill="#f5f8fb"/>
+<line x1="164.00" y1="104.00" x2="164.00" y2="475.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="164.0" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">0</text>
+<line x1="273.94" y1="104.00" x2="273.94" y2="475.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="273.9" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">200</text>
+<line x1="383.87" y1="104.00" x2="383.87" y2="475.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="383.9" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">400</text>
+<line x1="493.81" y1="104.00" x2="493.81" y2="475.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="493.8" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">600</text>
+<line x1="603.74" y1="104.00" x2="603.74" y2="475.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="603.7" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">800</text>
+<line x1="713.68" y1="104.00" x2="713.68" y2="475.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="713.7" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">1000</text>
+<line x1="823.61" y1="104.00" x2="823.61" y2="475.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="823.6" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">1200</text>
+<line x1="933.55" y1="104.00" x2="933.55" y2="475.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="933.5" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">1400</text>
+<rect x="18.0" y="121.0" width="4.0" height="19.0" rx="2" fill="#405bc3"/>
+<text x="31.0" y="136.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">CLK1</text>
+<rect x="191.5" y="118.5" width="27.5" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="246.5" y="118.5" width="27.5" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="301.4" y="118.5" width="27.5" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="356.4" y="118.5" width="27.5" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="411.4" y="118.5" width="27.5" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="466.3" y="118.5" width="27.5" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="521.3" y="118.5" width="27.5" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="576.3" y="118.5" width="27.5" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="631.2" y="118.5" width="27.5" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="686.2" y="118.5" width="27.5" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="741.2" y="118.5" width="27.5" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="796.1" y="118.5" width="27.5" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="851.1" y="118.5" width="27.5" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="906.1" y="118.5" width="27.5" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="961.0" y="118.5" width="27.5" height="24.0" rx="0" fill="#e8edfc"/>
+<path d="M164.00,142.50 H191.48 L191.48,118.50 H218.97 L218.97,142.50 H246.45 L246.45,118.50 H273.94 L273.94,142.50 H301.42 L301.42,118.50 H328.90 L328.90,142.50 H356.39 L356.39,118.50 H383.87 L383.87,142.50 H411.35 L411.35,118.50 H438.84 L438.84,142.50 H466.32 L466.32,118.50 H493.81 L493.81,142.50 H521.29 L521.29,118.50 H548.77 L548.77,142.50 H576.26 L576.26,118.50 H603.74 L603.74,142.50 H631.23 L631.23,118.50 H658.71 L658.71,142.50 H686.19 L686.19,118.50 H713.68 L713.68,142.50 H741.16 L741.16,118.50 H768.65 L768.65,142.50 H796.13 L796.13,118.50 H823.61 L823.61,142.50 H851.10 L851.10,118.50 H878.58 L878.58,142.50 H906.06 L906.06,118.50 H933.55 L933.55,142.50 H961.03 L961.03,118.50 H988.52 L988.52,142.50 H1016.00" fill="none" stroke="#405bc3" stroke-linejoin="round" stroke-width="2.4"/>
+<text x="1088.0" y="137.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#405bc3" text-anchor="middle">1</text>
+<rect x="18.0" y="174.0" width="4.0" height="19.0" rx="2" fill="#405bc3"/>
+<text x="31.0" y="189.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">RST1</text>
+<rect x="164.0" y="171.5" width="11.0" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="230.0" y="171.5" width="786.0" height="24.0" rx="0" fill="#e8edfc"/>
+<path d="M164.00,171.50 H174.99 L174.99,195.50 H229.96 L229.96,171.50 H1016.00" fill="none" stroke="#405bc3" stroke-linejoin="round" stroke-width="2.4"/>
+<text x="1088.0" y="190.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#405bc3" text-anchor="middle">1</text>
+<rect x="18.0" y="227.0" width="4.0" height="19.0" rx="2" fill="#405bc3"/>
+<text x="31.0" y="242.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">S0</text>
+<rect x="713.7" y="224.5" width="302.3" height="24.0" rx="0" fill="#e8edfc"/>
+<path d="M164.00,248.50 H713.68 L713.68,224.50 H1016.00" fill="none" stroke="#405bc3" stroke-linejoin="round" stroke-width="2.4"/>
+<text x="1088.0" y="243.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#405bc3" text-anchor="middle">1</text>
+<rect x="18.0" y="280.0" width="4.0" height="19.0" rx="2" fill="#087c6c"/>
+<text x="31.0" y="295.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">T1</text>
+<rect x="246.5" y="277.5" width="55.0" height="24.0" rx="0" fill="#ddf5ef"/>
+<rect x="741.2" y="277.5" width="55.0" height="24.0" rx="0" fill="#ddf5ef"/>
+<rect x="961.0" y="277.5" width="55.0" height="24.0" rx="0" fill="#ddf5ef"/>
+<path d="M164.00,301.50 H246.45 L246.45,277.50 H301.42 L301.42,301.50 H741.16 L741.16,277.50 H796.13 L796.13,301.50 H961.03 L961.03,277.50 H1016.00" fill="none" stroke="#087c6c" stroke-linejoin="round" stroke-width="2.4"/>
+<text x="1088.0" y="296.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#087c6c" text-anchor="middle">0</text>
+<rect x="18.0" y="333.0" width="4.0" height="19.0" rx="2" fill="#087c6c"/>
+<text x="31.0" y="348.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">T2</text>
+<rect x="301.4" y="330.5" width="55.0" height="24.0" rx="0" fill="#ddf5ef"/>
+<rect x="796.1" y="330.5" width="55.0" height="24.0" rx="0" fill="#ddf5ef"/>
+<path d="M164.00,354.50 H301.42 L301.42,330.50 H356.39 L356.39,354.50 H796.13 L796.13,330.50 H851.10 L851.10,354.50 H1016.00" fill="none" stroke="#087c6c" stroke-linejoin="round" stroke-width="2.4"/>
+<text x="1088.0" y="349.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#087c6c" text-anchor="middle">0</text>
+<rect x="18.0" y="386.0" width="4.0" height="19.0" rx="2" fill="#087c6c"/>
+<text x="31.0" y="401.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">T3</text>
+<rect x="356.4" y="383.5" width="55.0" height="24.0" rx="0" fill="#ddf5ef"/>
+<rect x="851.1" y="383.5" width="55.0" height="24.0" rx="0" fill="#ddf5ef"/>
+<path d="M164.00,407.50 H356.39 L356.39,383.50 H411.35 L411.35,407.50 H851.10 L851.10,383.50 H906.06 L906.06,407.50 H1016.00" fill="none" stroke="#087c6c" stroke-linejoin="round" stroke-width="2.4"/>
+<text x="1088.0" y="402.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#087c6c" text-anchor="middle">0</text>
+<rect x="18.0" y="439.0" width="4.0" height="19.0" rx="2" fill="#087c6c"/>
+<text x="31.0" y="454.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">T4</text>
+<rect x="411.4" y="436.5" width="55.0" height="24.0" rx="0" fill="#ddf5ef"/>
+<rect x="906.1" y="436.5" width="55.0" height="24.0" rx="0" fill="#ddf5ef"/>
+<path d="M164.00,460.50 H411.35 L411.35,436.50 H466.32 L466.32,460.50 H906.06 L906.06,436.50 H961.03 L961.03,460.50 H1016.00" fill="none" stroke="#087c6c" stroke-linejoin="round" stroke-width="2.4"/>
+<text x="1088.0" y="455.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#087c6c" text-anchor="middle">1</text>
+<line x1="164.00" y1="104.00" x2="164.00" y2="475.00" stroke="#bacbd6" stroke-width="1" />
+<line x1="1016.00" y1="104.00" x2="1016.00" y2="475.00" stroke="#bacbd6" stroke-width="1" />
+<line x1="911.56" y1="104.00" x2="911.56" y2="475.00" stroke="#d77724" stroke-width="1.6" stroke-dasharray="5 4"/>
+<path d="M905.56 104 h12 l-6 8 z" fill="#d77724"/>
+<line x1="0.00" y1="475.00" x2="1160.00" y2="475.00" stroke="#dce5ec" stroke-width="1" />
+<rect x="24.0" y="495.0" width="13.0" height="8.0" rx="2" fill="#405bc3"/>
+<text x="45.0" y="505.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="start">输入</text>
+<rect x="106.0" y="495.0" width="13.0" height="8.0" rx="2" fill="#087c6c"/>
+<text x="127.0" y="505.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="start">输出</text>
+<rect x="188.0" y="495.0" width="13.0" height="8.0" rx="2" fill="#d77724"/>
+<text x="209.0" y="505.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="start">读数位置</text>
+<text x="1136.0" y="505.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="end">高电平为 1，低电平为 0</text>
+</svg>

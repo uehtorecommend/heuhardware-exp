@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="472" viewBox="0 0 1160 472" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">3.8 · 关掉 clken 后尝试写 FF</title>
+<desc id="chart-desc">时钟使能为 0 时输出保持，写请求没有生效。4850 ns 上升沿后读回 10，5150 ns 后地址 0A 仍返回 34。</desc>
+<rect x="0.0" y="0.0" width="1160.0" height="472.0" rx="0" fill="#fdfefe"/>
+<rect x="0.0" y="0.0" width="1160.0" height="59.0" rx="0" fill="#112c41"/>
+<rect x="19.0" y="13.0" width="82.0" height="33.0" rx="7" fill="#204459"/>
+<text x="60.0" y="36.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#88e3cf" text-anchor="middle">03.08</text>
+<text x="118.0" y="39.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="23" font-weight="600" fill="#f8fcff" text-anchor="start">关掉 clken 后尝试写 FF</text>
+<text x="1138.0" y="37.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="500" fill="#d2e1e8" text-anchor="end">时间 / ns     4200 – 5450</text>
+<rect x="0.0" y="59.0" width="1160.0" height="45.0" rx="0" fill="#edf3f7"/>
+<text x="24.0" y="88.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="600" fill="#506b80" text-anchor="start">信号</text>
+<text x="1088.0" y="88.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="700" fill="#a34c0d" text-anchor="middle">4900 ns</text>
+<rect x="0.0" y="157.0" width="1160.0" height="53.0" rx="0" fill="#f5f8fb"/>
+<rect x="0.0" y="263.0" width="1160.0" height="53.0" rx="0" fill="#f5f8fb"/>
+<rect x="0.0" y="369.0" width="1160.0" height="53.0" rx="0" fill="#f5f8fb"/>
+<line x1="164.00" y1="104.00" x2="164.00" y2="422.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="164.0" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">4200</text>
+<line x1="300.32" y1="104.00" x2="300.32" y2="422.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="300.3" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">4400</text>
+<line x1="436.64" y1="104.00" x2="436.64" y2="422.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="436.6" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">4600</text>
+<line x1="572.96" y1="104.00" x2="572.96" y2="422.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="573.0" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">4800</text>
+<line x1="709.28" y1="104.00" x2="709.28" y2="422.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="709.3" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">5000</text>
+<line x1="845.60" y1="104.00" x2="845.60" y2="422.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="845.6" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">5200</text>
+<line x1="981.92" y1="104.00" x2="981.92" y2="422.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="981.9" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">5400</text>
+<rect x="18.0" y="121.0" width="4.0" height="19.0" rx="2" fill="#405bc3"/>
+<text x="31.0" y="136.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">clock</text>
+<rect x="198.1" y="118.5" width="34.1" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="266.2" y="118.5" width="34.1" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="334.4" y="118.5" width="34.1" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="402.6" y="118.5" width="34.1" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="470.7" y="118.5" width="34.1" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="538.9" y="118.5" width="34.1" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="607.0" y="118.5" width="34.1" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="675.2" y="118.5" width="34.1" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="743.4" y="118.5" width="34.1" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="811.5" y="118.5" width="34.1" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="879.7" y="118.5" width="34.1" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="947.8" y="118.5" width="34.1" height="24.0" rx="0" fill="#e8edfc"/>
+<path d="M164.00,142.50 H198.08 L198.08,118.50 H232.16 L232.16,142.50 H266.24 L266.24,118.50 H300.32 L300.32,142.50 H334.40 L334.40,118.50 H368.48 L368.48,142.50 H402.56 L402.56,118.50 H436.64 L436.64,142.50 H470.72 L470.72,118.50 H504.80 L504.80,142.50 H538.88 L538.88,118.50 H572.96 L572.96,142.50 H607.04 L607.04,118.50 H641.12 L641.12,142.50 H675.20 L675.20,118.50 H709.28 L709.28,142.50 H743.36 L743.36,118.50 H777.44 L777.44,142.50 H811.52 L811.52,118.50 H845.60 L845.60,142.50 H879.68 L879.68,118.50 H913.76 L913.76,142.50 H947.84 L947.84,118.50 H981.92 L981.92,142.50 H1016.00" fill="none" stroke="#405bc3" stroke-linejoin="round" stroke-width="2.4"/>
+<text x="1088.0" y="137.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#405bc3" text-anchor="middle">0</text>
+<rect x="18.0" y="174.0" width="4.0" height="19.0" rx="2" fill="#405bc3"/>
+<text x="31.0" y="189.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">clken</text>
+<rect x="164.0" y="171.5" width="136.3" height="24.0" rx="0" fill="#e8edfc"/>
+<rect x="573.0" y="171.5" width="443.0" height="24.0" rx="0" fill="#e8edfc"/>
+<path d="M164.00,171.50 H300.32 L300.32,195.50 H572.96 L572.96,171.50 H1016.00" fill="none" stroke="#405bc3" stroke-linejoin="round" stroke-width="2.4"/>
+<text x="1088.0" y="190.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#405bc3" text-anchor="middle">1</text>
+<rect x="18.0" y="227.0" width="4.0" height="19.0" rx="2" fill="#405bc3"/>
+<text x="31.0" y="242.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">wren</text>
+<rect x="368.5" y="224.5" width="136.3" height="24.0" rx="0" fill="#e8edfc"/>
+<path d="M164.00,248.50 H368.48 L368.48,224.50 H504.80 L504.80,248.50 H1016.00" fill="none" stroke="#405bc3" stroke-linejoin="round" stroke-width="2.4"/>
+<text x="1088.0" y="243.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#405bc3" text-anchor="middle">0</text>
+<rect x="18.0" y="280.0" width="4.0" height="19.0" rx="2" fill="#405bc3"/>
+<text x="31.0" y="295.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">address</text>
+<polygon points="164.00,289.50 169.00,275.50 295.32,275.50 300.32,289.50 295.32,303.50 169.00,303.50" stroke="#405bc3" stroke-width="1.7" fill="#e8edfc"/>
+<text x="232.2" y="295.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#405bc3" text-anchor="middle">0A</text>
+<polygon points="300.32,289.50 305.32,275.50 772.44,275.50 777.44,289.50 772.44,303.50 305.32,303.50" stroke="#405bc3" stroke-width="1.7" fill="#e8edfc"/>
+<text x="538.9" y="295.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#405bc3" text-anchor="middle">01</text>
+<polygon points="777.44,289.50 782.44,275.50 1011.00,275.50 1016.00,289.50 1011.00,303.50 782.44,303.50" stroke="#405bc3" stroke-width="1.7" fill="#e8edfc"/>
+<text x="896.7" y="295.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#405bc3" text-anchor="middle">0A</text>
+<text x="1088.0" y="296.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#405bc3" text-anchor="middle">01</text>
+<rect x="18.0" y="333.0" width="4.0" height="19.0" rx="2" fill="#405bc3"/>
+<text x="31.0" y="348.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">data</text>
+<polygon points="164.00,342.50 169.00,328.50 295.32,328.50 300.32,342.50 295.32,356.50 169.00,356.50" stroke="#405bc3" stroke-width="1.7" fill="#e8edfc"/>
+<text x="232.2" y="348.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#405bc3" text-anchor="middle">34</text>
+<polygon points="300.32,342.50 305.32,328.50 567.96,328.50 572.96,342.50 567.96,356.50 305.32,356.50" stroke="#405bc3" stroke-width="1.7" fill="#e8edfc"/>
+<text x="436.6" y="348.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#405bc3" text-anchor="middle">FF</text>
+<polygon points="572.96,342.50 577.96,328.50 1011.00,328.50 1016.00,342.50 1011.00,356.50 577.96,356.50" stroke="#405bc3" stroke-width="1.7" fill="#e8edfc"/>
+<text x="794.5" y="348.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#405bc3" text-anchor="middle">00</text>
+<text x="1088.0" y="349.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#405bc3" text-anchor="middle">00</text>
+<rect x="18.0" y="386.0" width="4.0" height="19.0" rx="2" fill="#087c6c"/>
+<text x="31.0" y="401.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">q</text>
+<polygon points="164.00,395.50 169.00,381.50 602.04,381.50 607.04,395.50 602.04,409.50 169.00,409.50" stroke="#087c6c" stroke-width="1.7" fill="#ddf5ef"/>
+<text x="385.5" y="401.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#087c6c" text-anchor="middle">34</text>
+<polygon points="607.04,395.50 612.04,381.50 806.52,381.50 811.52,395.50 806.52,409.50 612.04,409.50" stroke="#087c6c" stroke-width="1.7" fill="#ddf5ef"/>
+<text x="709.3" y="401.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#087c6c" text-anchor="middle">10</text>
+<polygon points="811.52,395.50 816.52,381.50 1011.00,381.50 1016.00,395.50 1011.00,409.50 816.52,409.50" stroke="#087c6c" stroke-width="1.7" fill="#ddf5ef"/>
+<text x="913.8" y="401.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#087c6c" text-anchor="middle">34</text>
+<text x="1088.0" y="402.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#087c6c" text-anchor="middle">10</text>
+<line x1="164.00" y1="104.00" x2="164.00" y2="422.00" stroke="#bacbd6" stroke-width="1" />
+<line x1="1016.00" y1="104.00" x2="1016.00" y2="422.00" stroke="#bacbd6" stroke-width="1" />
+<line x1="641.12" y1="104.00" x2="641.12" y2="422.00" stroke="#d77724" stroke-width="1.6" stroke-dasharray="5 4"/>
+<path d="M635.12 104 h12 l-6 8 z" fill="#d77724"/>
+<line x1="0.00" y1="422.00" x2="1160.00" y2="422.00" stroke="#dce5ec" stroke-width="1" />
+<rect x="24.0" y="442.0" width="13.0" height="8.0" rx="2" fill="#405bc3"/>
+<text x="45.0" y="452.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="start">输入</text>
+<rect x="106.0" y="442.0" width="13.0" height="8.0" rx="2" fill="#087c6c"/>
+<text x="127.0" y="452.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="start">输出</text>
+<rect x="188.0" y="442.0" width="13.0" height="8.0" rx="2" fill="#d77724"/>
+<text x="209.0" y="452.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="start">读数位置</text>
+<text x="1136.0" y="452.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="end">总线用十六进制</text>
+</svg>
