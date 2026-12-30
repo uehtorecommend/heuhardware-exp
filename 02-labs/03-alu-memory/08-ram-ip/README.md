@@ -19,6 +19,15 @@
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#3_8)
 
+**验收要点**　这个单端口 IP 另有 clken。判定写请求能否生效，要同时检查它和 wren。
+
+- [251 ns](../../../05-tools/waves.html#3_8~251)　地址 01 正常写入，观察写入沿刚过时 q 对应哪份数据。　`clken · wren · address · data · q`
+- [4551 ns](../../../05-tools/waves.html#3_8~4551)　同址请求写 FF。与上次相比，哪一个控制条件不同？　`clken · wren · address · data · q`
+
+**自己试**　在副本中将 clken 提前到 4600 ns 恢复，数清还剩几个有效写入沿，再核对读回值。
+
+**对照资料**　[第 3 次课 · 第 52 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=52)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　怎样利用这两个读数区分“禁止写入”和“只冻结显示”？</summary>
 

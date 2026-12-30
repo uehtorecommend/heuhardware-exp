@@ -4,39 +4,39 @@
 <rect x="0.0" y="0.0" width="1160.0" height="525.0" rx="0" fill="#fdfefe"/>
 <rect x="0.0" y="0.0" width="1160.0" height="59.0" rx="0" fill="#112c41"/>
 <rect x="19.0" y="13.0" width="82.0" height="33.0" rx="7" fill="#204459"/>
-<text x="60.0" y="36.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#88e3cf" text-anchor="middle">08.05</text>
-<text x="118.0" y="39.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="23" font-weight="600" fill="#f8fcff" text-anchor="start">按下、发声和松键是三个事件</text>
-<text x="1138.0" y="37.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="500" fill="#d2e1e8" text-anchor="end">时间 / ns     0 – 42000</text>
+<text x="60.0" y="36.0" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#88e3cf" text-anchor="middle">08.05</text>
+<text x="118.0" y="39.0" font-family="FZDocXiaoBiaoSong,方正公文小标宋,FZXiaoBiaoSong-B05S,方正小标宋简体,STZhongsong,华文中宋,Songti SC,SimSun,serif" font-size="24" font-weight="400" fill="#f8fcff" text-anchor="start">按下、发声和松键是三个事件</text>
+<text x="1138.0" y="37.0" font-family="MiSans,Source Han Sans CN,思源黑体 CN,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="500" fill="#d2e1e8" text-anchor="end">时间 / ns     0 – 42000</text>
 <rect x="0.0" y="59.0" width="1160.0" height="45.0" rx="0" fill="#edf3f7"/>
-<text x="24.0" y="88.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="600" fill="#506b80" text-anchor="start">信号</text>
-<text x="1088.0" y="88.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="700" fill="#a34c0d" text-anchor="middle">24400 ns</text>
+<text x="24.0" y="88.0" font-family="MiSans,Source Han Sans CN,思源黑体 CN,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="600" fill="#506b80" text-anchor="start">信号</text>
+<text x="1088.0" y="88.0" font-family="MiSans,Source Han Sans CN,思源黑体 CN,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="700" fill="#a34c0d" text-anchor="middle">24400 ns</text>
 <rect x="0.0" y="157.0" width="1160.0" height="53.0" rx="0" fill="#f5f8fb"/>
 <rect x="0.0" y="263.0" width="1160.0" height="53.0" rx="0" fill="#f5f8fb"/>
 <rect x="0.0" y="369.0" width="1160.0" height="53.0" rx="0" fill="#f5f8fb"/>
 <line x1="164.00" y1="104.00" x2="164.00" y2="475.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
-<text x="164.0" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">0</text>
+<text x="164.0" y="88.0" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">0</text>
 <line x1="265.43" y1="104.00" x2="265.43" y2="475.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
-<text x="265.4" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">5000</text>
+<text x="265.4" y="88.0" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">5000</text>
 <line x1="366.86" y1="104.00" x2="366.86" y2="475.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
-<text x="366.9" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">10000</text>
+<text x="366.9" y="88.0" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">10000</text>
 <line x1="468.29" y1="104.00" x2="468.29" y2="475.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
-<text x="468.3" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">15000</text>
+<text x="468.3" y="88.0" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">15000</text>
 <line x1="569.71" y1="104.00" x2="569.71" y2="475.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
-<text x="569.7" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">20000</text>
+<text x="569.7" y="88.0" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">20000</text>
 <line x1="671.14" y1="104.00" x2="671.14" y2="475.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
-<text x="671.1" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">25000</text>
+<text x="671.1" y="88.0" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">25000</text>
 <line x1="772.57" y1="104.00" x2="772.57" y2="475.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
-<text x="772.6" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">30000</text>
+<text x="772.6" y="88.0" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">30000</text>
 <line x1="874.00" y1="104.00" x2="874.00" y2="475.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
-<text x="874.0" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">35000</text>
+<text x="874.0" y="88.0" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">35000</text>
 <line x1="975.43" y1="104.00" x2="975.43" y2="475.00" stroke="#dce5ec" stroke-width="1" stroke-dasharray="4 4"/>
-<text x="975.4" y="88.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">40000</text>
+<text x="975.4" y="88.0" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#526a7e" text-anchor="middle">40000</text>
 <rect x="18.0" y="121.0" width="4.0" height="19.0" rx="2" fill="#405bc3"/>
-<text x="31.0" y="136.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">rst</text>
+<text x="31.0" y="136.5" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">rst</text>
 <path d="M164.00,118.50 H164.04 L164.04,142.50 H1016.00" fill="none" stroke="#405bc3" stroke-linejoin="round" stroke-width="2.4"/>
-<text x="1088.0" y="137.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#405bc3" text-anchor="middle">0</text>
+<text x="1088.0" y="137.0" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#405bc3" text-anchor="middle">0</text>
 <rect x="18.0" y="174.0" width="4.0" height="19.0" rx="2" fill="#405bc3"/>
-<text x="31.0" y="189.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">ps2_clk</text>
+<text x="31.0" y="189.5" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">ps2_clk</text>
 <rect x="164.0" y="171.5" width="6.1" height="24.0" rx="0" fill="#e8edfc"/>
 <rect x="174.1" y="171.5" width="6.1" height="24.0" rx="0" fill="#e8edfc"/>
 <rect x="184.3" y="171.5" width="6.1" height="24.0" rx="0" fill="#e8edfc"/>
@@ -72,9 +72,9 @@
 <rect x="902.4" y="171.5" width="6.1" height="24.0" rx="0" fill="#e8edfc"/>
 <rect x="912.5" y="171.5" width="103.5" height="24.0" rx="0" fill="#e8edfc"/>
 <path d="M164.00,171.50 H170.09 L170.09,195.50 H174.14 L174.14,171.50 H180.23 L180.23,195.50 H184.29 L184.29,171.50 H190.37 L190.37,195.50 H194.43 L194.43,171.50 H200.51 L200.51,195.50 H204.57 L204.57,171.50 H210.66 L210.66,195.50 H214.71 L214.71,171.50 H220.80 L220.80,195.50 H224.86 L224.86,171.50 H230.94 L230.94,195.50 H235.00 L235.00,171.50 H241.09 L241.09,195.50 H245.14 L245.14,171.50 H251.23 L251.23,195.50 H255.29 L255.29,171.50 H261.37 L261.37,195.50 H265.43 L265.43,171.50 H271.51 L271.51,195.50 H275.57 L275.57,171.50 H685.34 L685.34,195.50 H689.40 L689.40,171.50 H695.49 L695.49,195.50 H699.54 L699.54,171.50 H705.63 L705.63,195.50 H709.69 L709.69,171.50 H715.77 L715.77,195.50 H719.83 L719.83,171.50 H725.91 L725.91,195.50 H729.97 L729.97,171.50 H736.06 L736.06,195.50 H740.11 L740.11,171.50 H746.20 L746.20,195.50 H750.26 L750.26,171.50 H756.34 L756.34,195.50 H760.40 L760.40,171.50 H766.49 L766.49,195.50 H770.54 L770.54,171.50 H776.63 L776.63,195.50 H780.69 L780.69,171.50 H786.77 L786.77,195.50 H790.83 L790.83,171.50 H807.06 L807.06,195.50 H811.11 L811.11,171.50 H817.20 L817.20,195.50 H821.26 L821.26,171.50 H827.34 L827.34,195.50 H831.40 L831.40,171.50 H837.49 L837.49,195.50 H841.54 L841.54,171.50 H847.63 L847.63,195.50 H851.69 L851.69,171.50 H857.77 L857.77,195.50 H861.83 L861.83,171.50 H867.91 L867.91,195.50 H871.97 L871.97,171.50 H878.06 L878.06,195.50 H882.11 L882.11,171.50 H888.20 L888.20,195.50 H892.26 L892.26,171.50 H898.34 L898.34,195.50 H902.40 L902.40,171.50 H908.49 L908.49,195.50 H912.54 L912.54,171.50 H1016.00" fill="none" stroke="#405bc3" stroke-linejoin="round" stroke-width="2.4"/>
-<text x="1088.0" y="190.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#405bc3" text-anchor="middle">1</text>
+<text x="1088.0" y="190.0" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#405bc3" text-anchor="middle">1</text>
 <rect x="18.0" y="227.0" width="4.0" height="19.0" rx="2" fill="#405bc3"/>
-<text x="31.0" y="242.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">ps2_data</text>
+<text x="31.0" y="242.5" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">ps2_data</text>
 <rect x="164.0" y="224.5" width="2.0" height="24.0" rx="0" fill="#e8edfc"/>
 <rect x="186.3" y="224.5" width="20.3" height="24.0" rx="0" fill="#e8edfc"/>
 <rect x="216.7" y="224.5" width="10.1" height="24.0" rx="0" fill="#e8edfc"/>
@@ -84,42 +84,42 @@
 <rect x="853.7" y="224.5" width="10.1" height="24.0" rx="0" fill="#e8edfc"/>
 <rect x="904.4" y="224.5" width="111.6" height="24.0" rx="0" fill="#e8edfc"/>
 <path d="M164.00,224.50 H166.03 L166.03,248.50 H186.31 L186.31,224.50 H206.60 L206.60,248.50 H216.74 L216.74,224.50 H226.89 L226.89,248.50 H267.46 L267.46,224.50 H681.29 L681.29,248.50 H732.00 L732.00,224.50 H803.00 L803.00,248.50 H823.29 L823.29,224.50 H843.57 L843.57,248.50 H853.71 L853.71,224.50 H863.86 L863.86,248.50 H904.43 L904.43,224.50 H1016.00" fill="none" stroke="#405bc3" stroke-linejoin="round" stroke-width="2.4"/>
-<text x="1088.0" y="243.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#405bc3" text-anchor="middle">1</text>
+<text x="1088.0" y="243.0" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#405bc3" text-anchor="middle">1</text>
 <rect x="18.0" y="280.0" width="4.0" height="19.0" rx="2" fill="#087c6c"/>
-<text x="31.0" y="295.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">scan_code</text>
+<text x="31.0" y="295.5" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">scan_code</text>
 <polygon points="164.00,289.50 169.00,275.50 266.56,275.50 271.56,289.50 266.56,303.50 169.00,303.50" stroke="#087c6c" stroke-width="1.7" fill="#ddf5ef"/>
-<text x="217.8" y="295.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#087c6c" text-anchor="middle">00</text>
+<text x="217.8" y="295.1" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#087c6c" text-anchor="middle">00</text>
 <polygon points="271.56,289.50 276.56,275.50 1011.00,275.50 1016.00,289.50 1011.00,303.50 276.56,303.50" stroke="#087c6c" stroke-width="1.7" fill="#ddf5ef"/>
-<text x="643.8" y="295.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#087c6c" text-anchor="middle">16</text>
-<text x="1088.0" y="296.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#087c6c" text-anchor="middle">16</text>
+<text x="643.8" y="295.1" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#087c6c" text-anchor="middle">16</text>
+<text x="1088.0" y="296.0" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#087c6c" text-anchor="middle">16</text>
 <rect x="18.0" y="333.0" width="4.0" height="19.0" rx="2" fill="#087c6c"/>
-<text x="31.0" y="348.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">note</text>
+<text x="31.0" y="348.5" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">note</text>
 <polygon points="164.00,342.50 169.00,328.50 266.57,328.50 271.57,342.50 266.57,356.50 169.00,356.50" stroke="#087c6c" stroke-width="1.7" fill="#ddf5ef"/>
-<text x="217.8" y="348.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#087c6c" text-anchor="middle">0</text>
+<text x="217.8" y="348.1" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#087c6c" text-anchor="middle">0</text>
 <polygon points="271.57,342.50 276.57,328.50 903.54,328.50 908.54,342.50 903.54,356.50 276.57,356.50" stroke="#087c6c" stroke-width="1.7" fill="#ddf5ef"/>
-<text x="590.1" y="348.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#087c6c" text-anchor="middle">1</text>
+<text x="590.1" y="348.1" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#087c6c" text-anchor="middle">1</text>
 <polygon points="908.54,342.50 913.54,328.50 1011.00,328.50 1016.00,342.50 1011.00,356.50 913.54,356.50" stroke="#087c6c" stroke-width="1.7" fill="#ddf5ef"/>
-<text x="962.3" y="348.1" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#087c6c" text-anchor="middle">0</text>
-<text x="1088.0" y="349.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#087c6c" text-anchor="middle">1</text>
+<text x="962.3" y="348.1" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#087c6c" text-anchor="middle">0</text>
+<text x="1088.0" y="349.0" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#087c6c" text-anchor="middle">1</text>
 <rect x="18.0" y="386.0" width="4.0" height="19.0" rx="2" fill="#087c6c"/>
-<text x="31.0" y="401.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">speaker</text>
+<text x="31.0" y="401.5" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">speaker</text>
 <rect x="658.7" y="383.5" width="249.8" height="24.0" rx="0" fill="#ddf5ef"/>
 <path d="M164.00,407.50 H658.70 L658.70,383.50 H908.54 L908.54,407.50 H1016.00" fill="none" stroke="#087c6c" stroke-linejoin="round" stroke-width="2.4"/>
-<text x="1088.0" y="402.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#087c6c" text-anchor="middle">1</text>
+<text x="1088.0" y="402.0" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#087c6c" text-anchor="middle">1</text>
 <rect x="18.0" y="439.0" width="4.0" height="19.0" rx="2" fill="#087c6c"/>
-<text x="31.0" y="454.5" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">error</text>
+<text x="31.0" y="454.5" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="600" fill="#243b50" text-anchor="start">error</text>
 <path d="M164.00,460.50 H1016.00" fill="none" stroke="#087c6c" stroke-linejoin="round" stroke-width="2.4"/>
-<text x="1088.0" y="455.0" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#087c6c" text-anchor="middle">0</text>
+<text x="1088.0" y="455.0" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" fill="#087c6c" text-anchor="middle">0</text>
 <line x1="164.00" y1="104.00" x2="164.00" y2="475.00" stroke="#bacbd6" stroke-width="1" />
 <line x1="1016.00" y1="104.00" x2="1016.00" y2="475.00" stroke="#bacbd6" stroke-width="1" />
 <line x1="658.97" y1="104.00" x2="658.97" y2="475.00" stroke="#d77724" stroke-width="1.6" stroke-dasharray="5 4"/>
 <path d="M652.97 104 h12 l-6 8 z" fill="#d77724"/>
 <line x1="0.00" y1="475.00" x2="1160.00" y2="475.00" stroke="#dce5ec" stroke-width="1" />
 <rect x="24.0" y="495.0" width="13.0" height="8.0" rx="2" fill="#405bc3"/>
-<text x="45.0" y="505.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="start">输入</text>
+<text x="45.0" y="505.0" font-family="MiSans,Source Han Sans CN,思源黑体 CN,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="start">输入</text>
 <rect x="106.0" y="495.0" width="13.0" height="8.0" rx="2" fill="#087c6c"/>
-<text x="127.0" y="505.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="start">输出</text>
+<text x="127.0" y="505.0" font-family="MiSans,Source Han Sans CN,思源黑体 CN,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="start">输出</text>
 <rect x="188.0" y="495.0" width="13.0" height="8.0" rx="2" fill="#d77724"/>
-<text x="209.0" y="505.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="start">读数位置</text>
-<text x="1136.0" y="505.0" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="end">总线用十六进制</text>
+<text x="209.0" y="505.0" font-family="MiSans,Source Han Sans CN,思源黑体 CN,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="start">读数位置</text>
+<text x="1136.0" y="505.0" font-family="MiSans,Source Han Sans CN,思源黑体 CN,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#476377" text-anchor="end">总线用十六进制</text>
 </svg>

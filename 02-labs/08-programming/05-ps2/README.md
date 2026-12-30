@@ -19,6 +19,15 @@
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#8_5)
 
+**验收要点**　电子琴是教材拓展。本例用压缩时钟，重点看收帧、选音和扬声器翻转的先后。
+
+- [5302.7 ns](../../../05-tools/waves.html#8_5~5302.7)　收到 16H 后，哪一路已经响应按键？　`scan_code · error · note · speaker`
+- [24386.5 ns](../../../05-tools/waves.html#8_5~24386.5)　按键未变，扬声器为何到这时才第一次翻转？　`scan_code · note · speaker`
+
+**自己试**　在波形文件副本中翻转第一帧的奇偶校验位，重跑后查看 error 和 note。
+
+**对照资料**　[KX-CDS 讲义 · 第 90–91 页](../../../01-courseware/books/02-KX-CDS说明书及实验讲义.pdf#page=90)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　松键时扫描码仍然是 16H，为什么不能只用扫描码判断琴键是否按下？</summary>
 

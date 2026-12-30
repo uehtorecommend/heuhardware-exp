@@ -19,6 +19,15 @@
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#4_2)
 
+**验收要点**　本版用 Verilog 串起两次传输。总线数值没变时，也要用选择端辨认来源。
+
+- [3700 ns](../../../05-tools/waves.html#4_2~3700)　跟踪 RAM 输出经过总线的路径，核对 R2 的装入使能。　`sel · ram_q · bus · ld_r2 · r2`
+- [3900 ns](../../../05-tools/waves.html#4_2~3900)　比较两拍的 sel，指出这次实际驱动总线的部件。　`sel · r2 · bus · ld_led · led`
+
+**自己试**　在副本中取消 3600 至 3800 ns 的 R2 装入脉冲，预测末次显示并重新仿真。
+
+**对照资料**　[第 4 次课 · 第 4 页](../../../01-courseware/04-总线传输.pdf#page=4)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　为何同一上升沿既给 read_en 又给 ld_ir，可能拿到上次的 ram_q？</summary>
 
@@ -36,6 +45,15 @@
 IR 依次得到 00、10、20、30、40。首个 00 与复位值相同，要看 5700 ns 的装入沿。8100 ns 装入 STA，12900 ns 回到 ADD。
 
 [输入 VWF](fetch-ir.vwf) · [结果 VCD](fetch-ir.vcd) · [静态图](fetch-ir.svg) · [离线查看器](../../../05-tools/waves.html#4_2@fetch-ir)
+
+**验收要点**　通过跳转指令区分操作码和目标地址。这里的访问顺序由输入波形给定。
+
+- [12300 ns](../../../05-tools/waves.html#4_2@fetch-ir~12300)　读到 08 单元里的跳转目标时，IR 还保留着什么？　`ar · ram_q · bus · ld_ir · ir`
+- [12900 ns](../../../05-tools/waves.html#4_2@fetch-ir~12900)　把这次的 ar 与上次的 bus 对照，再看哪一拍允许更新 IR。　`ar · ram_q · bus · ld_ir · ir`
+
+**自己试**　在纸上把跳转目标改为 03，列出要同步修改的写入字节、下一次装入 AR 的值和预期操作码。
+
+**对照资料**　[第 4 次课 · 第 24 页](../../../01-courseware/04-总线传输.pdf#page=24)　[其他实验的要点](../../review.md)
 
 <details>
 <summary>验收自测　查找总线为 34 时的 IR。为什么数据不应被当作下一条指令？</summary>

@@ -21,6 +21,15 @@
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#3_6)
 
+**验收要点**　本扩展改用八位 ROM，增加时钟使能。比较同一地址在两种使能状态下的输出。
+
+- [350.001 ns](../../../05-tools/waves.html#3_6~350.001)　对照 ip_rom.mif，记下地址 03 正常读出时的值。　`clock · clken · address · q`
+- [6750.001 ns](../../../05-tools/waves.html#3_6~6750.001)　又到 03，时钟也有上升沿。向前追查 q 最后一次更新时的地址。　`clock · clken · address · q`
+
+**自己试**　在副本中把 clken 的恢复时间提前到 6700 ns，预测并验证下一拍的 q。
+
+**对照资料**　[第 3 次课 · 第 29–30 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=29)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　如果只观察 address 而忽略 clken，会误判成哪类故障？</summary>
 

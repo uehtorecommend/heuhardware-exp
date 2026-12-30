@@ -32,9 +32,13 @@
 
 第一次做实验，先打开 [1.1 二选一选择器](02-labs/01-mux/01-mux21/) 中的 `mux21a0102.qpf`。编译后打开 `waveform.vwf`，运行 `Simulation → Run Functional Simulation`，在 15 ns 和 535 ns 比较 y 选中了哪一路。
 
+![二选一选择器在 15 ns 和 535 ns 的两条选通路径](05-tools/mux-compare.png)
+
 下载整个仓库后，双击 [index.html](index.html) 可以离线读教程、查课件和按次课找工程。想直接看信号变化，打开[波形实验台](05-tools/waves.html)，输入时间或点“前一沿”“后一沿”。GitHub 的 HTML 文件页显示源代码。
 
 **33 个独立实验工程 · 35 组波形 · 33 套板级配置**
+
+准备验收时，打开[验收要点速查](02-labs/review.md)。每组波形选了两个观察时刻，连到对应工程和课件页。先自己说出信号为何变化，再用工程副本试一次。
 
 ### 八次课动手路线
 

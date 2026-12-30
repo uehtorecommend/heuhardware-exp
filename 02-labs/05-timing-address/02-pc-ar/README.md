@@ -19,6 +19,15 @@
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#5_2)
 
+**验收要点**　对照程序计数器和地址寄存器，说明两次取指之间插入一次数据访问为何不影响执行顺序。
+
+- [905 ns](../../../05-tools/waves.html#5_2~905)　访问 0AH 时，下一条指令的地址保存在哪里？　`pc_b · pc_inc · bus · pc · ar`
+- [1105 ns](../../../05-tools/waves.html#5_2~1105)　ar 取到的是 pc 加一前还是加一后的值？　`pc_b · pc_inc · bus · pc · ar`
+
+**自己试**　在工程副本中只把 1000 至 1200 ns 的 bus 改成 AAH，验证 ar 的来源。
+
+**对照资料**　[第 5 次课 · 第 27 页](../../../01-courseware/05-时序与PC-AR.pdf#page=27) · [第 5 次课 · 第 30 页](../../../01-courseware/05-时序与PC-AR.pdf#page=30)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　把 pc_inc 在 900 ns 也置为 1，哪条顺序指令会被跳过？</summary>
 

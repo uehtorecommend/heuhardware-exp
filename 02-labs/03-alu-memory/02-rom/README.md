@@ -21,6 +21,15 @@
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#3_2)
 
+**验收要点**　地址换了，先看时钟，再判断 q 对应哪个单元。
+
+- [102 ns](../../../05-tools/waves.html#3_2~102)　地址已到 0A，查表看 q 还对应哪个地址。　`clock · address · q`
+- [105.001 ns](../../../05-tools/waves.html#3_2~105.001)　上升沿后，把 q 与课件中八进制地址 012 的数据逐位核对。　`clock · address · q`
+
+**自己试**　在纸上把八进制地址 013 换成波形里的地址，独立找到它第一次有效读出的时刻。
+
+**对照资料**　[第 3 次课 · 第 29–30 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=29) · [第 3 次课 · 第 38–39 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=38)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　把地址切到 39H，为什么能看见 222222？它能作为整机微指令直接使用吗？</summary>
 

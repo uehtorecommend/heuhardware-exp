@@ -19,6 +19,15 @@
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#2_2)
 
+**验收要点**　同样是 q 回到 00H，怎样区分计数溢出和异步清零？
+
+- [295 ns](../../../05-tools/waves.html#2_2~295)　向前看一拍，找出从 FFH 变为 00H 的时钟沿。　`clock · aclr · aload · q`
+- [325 ns](../../../05-tools/waves.html#2_2~325)　清零和置数同时有效，哪一项决定了此时的 q？　`clock · aclr · aload · data · q`
+
+**自己试**　在工程副本中只去掉 320 至 340 ns 的清零脉冲，比较两处读数。
+
+**对照资料**　[第 2 次课 · 第 16 页](../../../01-courseware/02-译码器计数器寄存器.pdf#page=16) · [第 2 次课 · 第 30 页](../../../01-courseware/02-译码器计数器寄存器.pdf#page=30)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　把起始值换成 FC，到首次回零还需要几个上升沿？</summary>
 

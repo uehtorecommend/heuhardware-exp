@@ -19,6 +19,15 @@ clk1 至 clk4 依次负责数据寄存器、地址寄存器、RAM 和输出寄�
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#4_1)
 
+**验收要点**　总线分时传地址和数据。以第二次写入为例，辨认两个时钟各管哪一步。
+
+- [170 ns](../../../05-tools/waves.html#4_1~170)　看 clk2 上升沿，记下这次写入要用的地址。　`clk2 · sel · d0 · bus`
+- [210 ns](../../../05-tools/waves.html#4_1~210)　比较 d0 和 bus，顺着 sel 找到送入 RAM 的数据来源。　`clk3 · we · sel · d0 · bus`
+
+**自己试**　在纸上列出第三次写入的地址、数据和采样时刻，再去读出阶段找对应的 led 值。
+
+**对照资料**　[第 4 次课 · 第 15–16 页](../../../01-courseware/04-总线传输.pdf#page=15) · [第 4 次课 · 第 19 页](../../../01-courseware/04-总线传输.pdf#page=19)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　先给 clk4，再给 clk3，为什么 LED 可能显示前一笔数据？</summary>
 

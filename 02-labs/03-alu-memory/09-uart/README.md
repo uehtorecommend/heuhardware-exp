@@ -19,6 +19,15 @@ TX 先发送 HELLO KOXIN 和回车换行，随后回显 55H 与 A5H。这里用 
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#3_9)
 
+**验收要点**　在讲义的欢迎语之后继续验证回显。加速波形里先认起始位，再按低位在先读数据。
+
+- [30000 ns](../../../05-tools/waves.html#3_9~30000)　从 RX 的下降沿开始，量出首帧相邻跳变的间隔。　`rst_n · uart_rx · uart_tx`
+- [31648.5 ns](../../../05-tools/waves.html#3_9~31648.5)　以 TX 的下降沿重新对齐，比较收发两帧中间的八个数据位。　`rst_n · uart_rx · uart_tx`
+
+**自己试**　独立找到第二个回显帧，在纸上标出每个数据位的采样中心，拼出字节再对照接收帧。
+
+**对照资料**　[UART 调试 · 第 2–4 页](../../../01-courseware/support/07-UART接线与调试.pdf#page=2)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　若串口助手全是乱码，应先核对哪些参数和接线方向？</summary>
 

@@ -21,6 +21,15 @@
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#7_1)
 
+**验收要点**　同一组 led 既能显示内存读数，也能显示运算结果。这里用 01H 与 02H，实做时按课件第 38 页设置本组的操作数。
+
+- [28270 ns](../../../05-tools/waves.html#7_1~28270)　读回 0AH 时，怎样判断显示的是已写入的加数？　`SWB · SWA · bus · LED_B · led`
+- [38670 ns](../../../05-tools/waves.html#7_1~38670)　第一次 OUT 时，用输入开关值和刚读回的加数验算总线值。　`I · d0 · bus · LED_B · led`
+
+**自己试**　在副本里只改写入 0AH 的数，重跑后核对前两次 OUT 的差。
+
+**对照资料**　[程序表 · 第 21 页](../../../01-courseware/07-08-基本模型机与扩展.pdf#page=21) · [控制台 · 第 23 页](../../../01-courseware/07-08-基本模型机与扩展.pdf#page=23) · [验收要求 · 第 38 页](../../../01-courseware/07-08-基本模型机与扩展.pdf#page=38)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　若 JMP 目标改成 00，且 d0 恒为 01，第二次 OUT 会得到什么？</summary>
 

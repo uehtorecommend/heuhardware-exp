@@ -19,6 +19,15 @@ M=0、S=9 时做加法。190 ns 的 CN=1，F=03。510 ns 的 CN=0，F=04。这�
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#3_1)
 
+**验收要点**　固定 A、B 和加法功能，分清外部进位输入与两片之间的进位。
+
+- [190 ns](../../../05-tools/waves.html#3_1~190)　看 S 为 9 的算术档，记下 F 和末级进位端。　`M · S · CN · F · CN4`
+- [510 ns](../../../05-tools/waves.html#3_1~510)　只改变 CN，结果差多少？查表判断哪个电平带入进位。　`M · S · CN · F · CN4`
+
+**自己试**　在副本中设 A 为 0F、B 为 01，先分两组四位手算，再核对高四位。
+
+**对照资料**　[第 3 次课 · 第 7 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=7) · [第 3 次课 · 第 9–10 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=9)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　在 770 ns 和 870 ns 分别检查异或与按位与。为什么 AEQB 不能当作普通的八位相等判断？</summary>
 

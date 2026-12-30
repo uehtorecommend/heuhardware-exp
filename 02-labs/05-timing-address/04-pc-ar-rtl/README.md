@@ -19,6 +19,15 @@
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#5_4)
 
+**验收要点**　本例的 ar 在跳转前多出一次 09H。对照总线数据和控制线，定位多出的一拍。
+
+- [2705 ns](../../../05-tools/waves.html#5_4~2705)　总线上已有 01H，为什么 ar 仍取到 09H？　`pc_b · pc_load · bus · pc · ar`
+- [2905 ns](../../../05-tools/waves.html#5_4~2905)　哪根控制线选择地址来源，哪根负责装入跳转目标？　`pc_b · pc_load · bus · pc · ar`
+
+**自己试**　在纸上重画最后两拍的控制波形，让地址从 08H 直接跳到 01H。
+
+**对照资料**　[第 5 次课 · 第 30 页](../../../01-courseware/05-时序与PC-AR.pdf#page=30)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　若 pc_load 与 pc_inc 都为 1，按这段代码 PC 最终取哪个值？</summary>
 

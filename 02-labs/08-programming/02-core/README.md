@@ -21,6 +21,15 @@
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#8_2)
 
+**验收要点**　本例运行程序 1。沿 r0、存储器和 led 追踪同一笔结果，区分加法写回和输出。
+
+- [4170 ns](../../../05-tools/waves.html#8_2~4170)　ADD 写回时，为什么 r0 和 led 还不同？　`ir · ar · r0 · led · out_valid`
+- [5050 ns](../../../05-tools/waves.html#8_2~5050)　看 out_valid 有效时的 ar，OUT 从哪里取数？　`ir · ar · r0 · led · out_valid`
+
+**自己试**　在两处之间找出 STA，核对它的写地址与 OUT 的读地址。
+
+**对照资料**　[第 7、8 次课 · 第 39 页](../../../01-courseware/07-08-基本模型机与扩展.pdf#page=39) · [第 7、8 次课 · 第 21 页](../../../01-courseware/07-08-基本模型机与扩展.pdf#page=21)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　若两个连续输出数据相同，只数 led 的变化次数会漏掉哪类情况？</summary>
 

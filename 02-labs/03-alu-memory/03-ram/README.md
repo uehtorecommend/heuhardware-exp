@@ -19,6 +19,15 @@
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#3_3)
 
+**验收要点**　跟踪同一个存储单元，区分输入端当前的数据和先前写入的内容。
+
+- [1650.001 ns](../../../05-tools/waves.html#3_3~1650.001)　找出写到 08 地址的字节，在课件程序表中标出它的位置。　`clock · we · address · data · q`
+- [3850.001 ns](../../../05-tools/waves.html#3_3~3850.001)　再次访问 08 时，data 和 q 已不同。哪一个能证明原值还在？　`clock · we · address · data · q`
+
+**自己试**　在副本中只改写入 08 的字节，重新仿真，检查 07 和 0A 的读数是否也变了。
+
+**对照资料**　[第 3 次课 · 第 52–53 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=52) · [第 3 次课 · 第 59 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=59)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　把 we 一直留在 1，第二轮再访问地址 01 时会发生什么？</summary>
 
@@ -36,6 +45,15 @@
 3100 ns 后地址 0A 返回 34。下一次访问地址 03，回到顺序指令流。0B 这里预置为 00，这组单独的 RAM 激励不执行加法。
 
 [输入 VWF](program-read.vwf) · [结果 VCD](program-read.vcd) · [静态图](program-read.svg) · [离线查看器](../../../05-tools/waves.html#3_3@program-read)
+
+**验收要点**　这组波形只模拟访存顺序。遇到存数指令的目标地址，要看写使能是否真的有效。
+
+- [3701 ns](../../../05-tools/waves.html#3_3@program-read~3701)　读完 04 后转到 0B，此拍有没有写入动作？　`clock · we · address · q`
+- [4301 ns](../../../05-tools/waves.html#3_3@program-read~4301)　读完 06 后又到 0B，对照上次读数，能否据此验证存数？　`clock · we · address · q`
+
+**自己试**　在副本中把第一次访问 0B 改成写入 5A，保留第二次读出，自己核对结果。
+
+**对照资料**　[第 3 次课 · 第 53 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=53) · [第 3 次课 · 第 60 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=60)　[其他实验的要点](../../review.md)
 
 <details>
 <summary>验收自测　为什么 02 地址内存放的 0A 与 0A 地址内存放的 34 含义不同？</summary>

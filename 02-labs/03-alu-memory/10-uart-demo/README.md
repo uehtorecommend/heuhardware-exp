@@ -19,6 +19,15 @@
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#3_10)
 
+**验收要点**　扩展版在欢迎语期间排队接收。区分停止位错误和队列溢出，再核对有效字节的发送顺序。
+
+- [31625.5 ns](../../../05-tools/waves.html#3_10~31625.5)　查看接收线和两个错误标志。这一帧应不应该进队列？　`rx · frame_error · overflow`
+- [60784.5 ns](../../../05-tools/waves.html#3_10~60784.5)　从第二个回显起始位向后读八位，回到接收端找它对应的帧。　`rx · tx · frame_error · overflow`
+
+**自己试**　在副本中把第三帧的停止位改为高电平，重新仿真并统计欢迎语之后的回显帧数。
+
+**对照资料**　[UART 调试 · 第 4 页](../../../01-courseware/support/07-UART接线与调试.pdf#page=4)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　把显示范围缩小到 31620–31632 ns，能否找到宽度恰好 1 ns 的错误脉冲？</summary>
 

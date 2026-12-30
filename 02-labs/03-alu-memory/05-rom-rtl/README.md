@@ -19,6 +19,15 @@
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#3_5)
 
+**验收要点**　本版用 ucode.mem 初始化。首行对应地址 00，查表时要换算行号。
+
+- [2450.001 ns](../../../05-tools/waves.html#3_5~2450.001)　在文件中找到地址 18 对应的行，核对六位十六进制数。　`clock · address · q`
+- [2550.001 ns](../../../05-tools/waves.html#3_5~2550.001)　下一字全为零。先查文件，再判断读出有无错误。　`clock · address · q`
+
+**自己试**　在副本中把第 26 行改为 123456，重新仿真，找出与原波形首次不同的时刻。
+
+**对照资料**　[第 3 次课 · 第 34–35 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=34) · [第 3 次课 · 第 42 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=42)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　如何区分“地址 0 的数据”和“上电时还没读过数据的输出”？</summary>
 

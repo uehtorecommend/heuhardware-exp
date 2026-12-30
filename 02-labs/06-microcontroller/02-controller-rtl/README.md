@@ -21,6 +21,15 @@
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#6_2)
 
+**验收要点**　本例用 exec_uaddr 标记当前控制字的地址。对照 uaddr，分清选好下址和取到新控制字的时刻。
+
+- [4010 ns](../../../05-tools/waves.html#6_2~4010)　T4 已选好 ADD 入口，此时控制字还属于哪个微地址？　`t · ir · uaddr · exec_uaddr · word`
+- [4030 ns](../../../05-tools/waves.html#6_2~4030)　进入下一轮 T1，哪两项一起更新？　`t · uaddr · exec_uaddr · word`
+
+**自己试**　找到 STA 的操作码 20H，在纸上列出同样两拍的微地址。
+
+**对照资料**　[第 6 次课 · 第 13 页](../../../01-courseware/06-微程序控制器.pdf#page=13) · [第 6 次课 · 第 24 页](../../../01-courseware/06-微程序控制器.pdf#page=24)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　只拨动 swb 和 swa 而不给控制器重新进入 00 的机会，会一直走哪一条路径？</summary>
 

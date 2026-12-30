@@ -17,6 +17,15 @@
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#5_3)
 
+**验收要点**　区分单步请求和四拍输出。结合 phase 与 t，判断松开 step 会不会中断这一组。
+
+- [255 ns](../../../05-tools/waves.html#5_3~255)　请求刚被采样，找出第一拍对应的相位编号。　`step · tick · busy · phase · t`
+- [555 ns](../../../05-tools/waves.html#5_3~555)　step 已回到低电平，哪两条信号能说明第四拍仍在输出？　`step · tick · busy · phase · t`
+
+**自己试**　在工程副本中把 step 的高电平延长到 950 ns，数一数单步期间共输出了几组。
+
+**对照资料**　[第 5 次课 · 第 10 页](../../../01-courseware/05-时序与PC-AR.pdf#page=10)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　若 tick 暂停在半组，怎样区分暂停与已经完成？</summary>
 

@@ -19,6 +19,15 @@
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#2_5)
 
+**验收要点**　保持 aload 有效，只撤销 aclr。重新置数是否需要等到时钟上升沿？
+
+- [760 ns](../../../05-tools/waves.html#2_5~760)　两根控制线都为高，为什么 q 和 data 不同？　`clock · aclr · aload · data · q`
+- [790 ns](../../../05-tools/waves.html#2_5~790)　回看 780 ns，找出 q 变化时唯一改变的控制线。　`clock · aclr · aload · data · q`
+
+**自己试**　在工程副本中把 aload 的下降沿推迟到 1000 ns，找出恢复计数的时刻。
+
+**对照资料**　[第 2 次课 · 第 16 页](../../../01-courseware/02-译码器计数器寄存器.pdf#page=16) · [第 2 次课 · 第 42 页](../../../01-courseware/02-译码器计数器寄存器.pdf#page=42)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　如果在 850 ns 的上升沿同时撤销装载，为什么不同仿真器可能给出不同计数？</summary>
 

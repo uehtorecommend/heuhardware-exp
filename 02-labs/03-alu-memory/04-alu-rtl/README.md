@@ -17,6 +17,15 @@
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#3_4)
 
+**验收要点**　用 Verilog 版的两组分支对照功能表，重点看模式位怎样改变运算。
+
+- [650 ns](../../../05-tools/waves.html#3_4~650)　固定 s 为 6，按位写出逻辑运算的结果。　`m · s · a · b · f`
+- [2250 ns](../../../05-tools/waves.html#3_4~2250)　切到算术档，查 cn 为 0 的一列，解释八位结果为何是 FF。　`m · s · cn · f · carry`
+
+**自己试**　保持 s 为 6，在纸上预测 cn 改为 1 后的算术结果，自己找出对应波形。
+
+**对照资料**　[第 3 次课 · 第 9–10 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=9)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　把 a 换为 FF、b 换为 01，观察 carry 和 cn8 的关系。</summary>
 

@@ -19,6 +19,15 @@
 
 [输入 VWF](waveform.vwf) · [结果 VCD](waveform.vcd) · [静态图](wave.svg) · [离线查看器](../../../05-tools/waves.html#3_7)
 
+**验收要点**　本版连续两拍写同一地址。对照非阻塞赋值，判断 q 读到哪一拍的内容。
+
+- [251 ns](../../../05-tools/waves.html#3_7~251)　首次写 01 地址，比较 data 和 q。别把这里的 00 当成所有 RAM 的初值。　`clock · wren · address · data · q`
+- [351 ns](../../../05-tools/waves.html#3_7~351)　输入没变，q 却变了。对照时钟块里的两条赋值找原因。　`clock · wren · address · data · q`
+
+**自己试**　在副本中把 300 至 400 ns 的写入值改为 22，预测当拍和稍后读回的 q。
+
+**对照资料**　[第 3 次课 · 第 52–53 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=52)　[其他实验的要点](../../review.md)
+
 <details>
 <summary>验收自测　对照 3.8，哪个版本在写入沿后就可以看到新数据？</summary>
 
