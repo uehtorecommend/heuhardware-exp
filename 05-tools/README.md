@@ -29,6 +29,12 @@ python 05-tools/assemble.py 02-labs/08-programming/04-extended/shifts.asm --inpu
 - [assemble.py](assemble.py) 组装课程示例用的 R0 指令子集，按地址打印应写入的字节，并用指令级模型预测 OUT。地址和数据可写成 `0x0A`、`0AH` 或十进制 `10`，支持标签、`.ORG`、`.BYTE`。未指定的间隙补零。基本指令为 IN、ADD、STA、OUT、JMP，移位扩展为 RR、RRC、RL、RLC。它不写入硬件，也不会替你改 VWF。
 - 上述三份程序的预期输出分别为 `03 05 07 09 0B`、`06 05 0E`、`80 C0 81 03 82 41`。程序输出按低八位保留。
 
+## 检查 Git 是否收齐文件
+
+在带有 `.git` 的仓库根目录运行 `python 05-tools/check_git.py`。[检查脚本](check_git.py)会列出文件计数，检查工作区缺失、未跟踪和已跟踪但命中忽略规则的情况，并用嵌套工程的样例路径测试 [.gitignore](../.gitignore)。它只读文件和版本索引。下载的 ZIP 没有 Git 历史，解压后可以直接用上面的 `check.py` 核对工程。
+
+如果新写的仿真文件没有出现在 `git status` 中，执行 `git check-ignore -v -- 文件路径` 找到具体规则。保留自己编写的测试平台和仿真脚本，重新编译生成的数据库与下载文件留在工程的输出目录。
+
 ## 重新运行可移植的 Verilog 示例
 
 装有 Icarus Verilog 的电脑可以把 `iverilog` 和 `vvp` 所在目录加入当前会话的 PATH，再运行以下命令。整理时使用了 [MSYS2 提供的 Icarus Verilog 13.0](https://packages.msys2.org/packages/mingw-w64-ucrt-x86_64-iverilog)。

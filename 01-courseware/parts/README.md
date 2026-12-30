@@ -31,4 +31,6 @@ iverilog -g2005 -s uart_test_tb -o uart.vvp src/uart_test.v src/uart_rx.v src/ua
 vvp uart.vvp
 ```
 
+使用 ModelSim 时，在 Transcript 窗口将工作目录切换到包含 `uart_test.qpf` 的 [uart](uart/) 文件夹，输入 `do start.do`。这个[启动脚本](uart/start.do)会编译收发模块和测试平台，显示复位、收发引脚与解码结果。时钟周期为 50 ns，接收满 13 个字节后停下，最后两个字节为 `0D 0A`。
+
 本目录两套旧版例程用于读源码。实际下载优先用带独立复位、引脚和时序说明的 [UART 板级工程](../../03-board/03-uart/) 或 [PS/2 板级工程](../../03-board/08-ps2/)。
