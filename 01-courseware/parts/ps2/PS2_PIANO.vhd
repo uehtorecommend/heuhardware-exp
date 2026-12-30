@@ -5,9 +5,9 @@ use	ieee.std_logic_unsigned.all;
 
  ENTITY PS2_PIANO IS
     PORT (    RESET  :   in std_logic;
-		       CLK    :   in std_logic;
-	     	 PS2CLK  :  IN  STD_LOGIC;
-		     PS2DATA :  IN  STD_LOGIC;
+               CLK    :   in std_logic;
+             PS2CLK  :  IN  STD_LOGIC;
+             PS2DATA :  IN  STD_LOGIC;
              ps2DOUT  :  out  std_logic_vector(7 downto 0));
 
  END PS2_PIANO;
@@ -51,31 +51,31 @@ ARCHITECTURE bdf_type OF PS2_PIANO IS
          end process;
 ----------------------------------------------------------
 u1: process(CLK,RESET) begin
-	  if RESET = '1' then
-		 lowtimecount <= (others => '0');
-		 enk <= '0';  ps2_CLK_s <= '1';
-	  elsif falling_edge(CLK) then
+      if RESET = '1' then
+         lowtimecount <= (others => '0');
+         enk <= '0';  ps2_CLK_s <= '1';
+      elsif falling_edge(CLK) then
 ----------------------
       if  flag='1'  then
 ---------------------
-		 if lowtimecount < 100 then
-			lowtimecount <= lowtimecount + 1;	ps2_CLK_s <= '0';
-		 elsif lowtimecount <120 then
-			lowtimecount <= lowtimecount + 1;	enk <= '1';
-		 else	ps2_CLK_s <= '1';	enk <= '0'; 	end if;
-	end if;
+         if lowtimecount < 100 then
+            lowtimecount <= lowtimecount + 1;	ps2_CLK_s <= '0';
+         elsif lowtimecount <120 then
+            lowtimecount <= lowtimecount + 1;	enk <= '1';
+         else	ps2_CLK_s <= '1';	enk <= '0'; 	end if;
+    end if;
 end if;
     end process;
 
 u2:process(CLK) begin
-	if falling_edge(CLK) then	ps2_CLK_r <= PS2CLK;
-	end if;
+    if falling_edge(CLK) then	ps2_CLK_r <= PS2CLK;
+    end if;
     end process;
 
 u3:process(ps2_CLK_r,enk) begin
      if enk = '1' then 	senddata <= '1' & ps2_f4 ;
-	 elsif falling_edge(ps2_CLK_r) then
-  	    senddata(11 downto 0) <= '1' & senddata(11 downto 1);	 end if;
+     elsif falling_edge(ps2_CLK_r) then
+        senddata(11 downto 0) <= '1' & senddata(11 downto 1);	 end if;
    end process;
 
 ------------------------------------------------Receve part--------------------------

@@ -9,9 +9,9 @@ use	ieee.std_logic_unsigned.all;
                 SPKS  : OUT STD_LOGIC  ;
 
                reset  :   in std_logic;
-		       clk    :   in std_logic;		-- 750kHz
-	     	 ps2_clk  :  IN  STD_LOGIC;
-		     ps2_data :  IN  STD_LOGIC;
+               clk    :   in std_logic;		-- 750kHz
+             ps2_clk  :  IN  STD_LOGIC;
+             ps2_data :  IN  STD_LOGIC;
     -------------------------------------------
           enk_1       :  out  std_logic;
          countout     :  out std_logic_vector(3 downto 0);
@@ -64,31 +64,31 @@ ARCHITECTURE bdf_type OF ps2_mouse9 IS
          end process;
 ----------------------------------------------------------
 u1: process(clk,reset) begin
-	  if reset = '1' then
-		 lowtimecount <= (others => '0');
-		 enk <= '0';  ps2_clk_s <= '1';
-	  elsif falling_edge(clk) then
+      if reset = '1' then
+         lowtimecount <= (others => '0');
+         enk <= '0';  ps2_clk_s <= '1';
+      elsif falling_edge(clk) then
 ----------------------
       if  flag='1'  then
 ---------------------
-		 if lowtimecount < 100 then
-			lowtimecount <= lowtimecount + 1;	ps2_clk_s <= '0';
-		 elsif lowtimecount <120 then
-			lowtimecount <= lowtimecount + 1;	enk <= '1';
-		 else	ps2_clk_s <= '1';	enk <= '0'; 	end if;
-	end if;
+         if lowtimecount < 100 then
+            lowtimecount <= lowtimecount + 1;	ps2_clk_s <= '0';
+         elsif lowtimecount <120 then
+            lowtimecount <= lowtimecount + 1;	enk <= '1';
+         else	ps2_clk_s <= '1';	enk <= '0'; 	end if;
+    end if;
 end if;
     end process;
 
 u2:process(clk) begin
-	if falling_edge(clk) then	ps2_clk_r <= ps2_clk;
-	end if;
+    if falling_edge(clk) then	ps2_clk_r <= ps2_clk;
+    end if;
     end process;
 
 u3:process(ps2_clk_r,enk) begin
      if enk = '1' then 	senddata <= '1' & ps2_f4 ;
-	 elsif falling_edge(ps2_clk_r) then
-  	    senddata(11 downto 0) <= '1' & senddata(11 downto 1);	 end if;
+     elsif falling_edge(ps2_clk_r) then
+        senddata(11 downto 0) <= '1' & senddata(11 downto 1);	 end if;
    end process;
 
 ------------------------------------------------Receve part--------------------------
