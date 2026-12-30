@@ -1,0 +1,20 @@
+﻿Revision,模式,信号,FPGA引脚,方向,面板或接口,IO标准,输出驱动(mA)
+Timing0102,5,CLK1,V1,input,PIO2：按键3开关,3.3-V LVTTL,
+Timing0102,5,RST1,Y7,input,PIO6：按键7开关,3.3-V LVTTL,
+Timing0102,5,S0,AB3,input,PIO4：按键5开关,3.3-V LVTTL,
+Timing0102,5,T1,AB5,output,PIO11：LED D4,3.3-V LVTTL,8
+Timing0102,5,T2,AA3,output,PIO10：LED D3,3.3-V LVTTL,8
+Timing0102,5,T3,W2,output,PIO9：LED D2,3.3-V LVTTL,8
+Timing0102,5,T4,U2,output,PIO8：LED D1,3.3-V LVTTL,8
+timing40102,5,clk,V1,input,PIO2：按键3开关,3.3-V LVTTL,
+timing40102,5,rst,Y7,input,PIO6：按键7开关,3.3-V LVTTL,
+timing40102,5,continuous,AB3,input,PIO4：按键5开关,3.3-V LVTTL,
+timing40102,5,tick,N1,input,PIO0：按键1开关,3.3-V LVTTL,
+timing40102,5,step,R1,input,PIO1：按键2开关,3.3-V LVTTL,
+timing40102,5,t[0],AB5,output,PIO11：LED D4,3.3-V LVTTL,8
+timing40102,5,t[1],AA3,output,PIO10：LED D3,3.3-V LVTTL,8
+timing40102,5,t[2],W2,output,PIO9：LED D2,3.3-V LVTTL,8
+timing40102,5,t[3],U2,output,PIO8：LED D1,3.3-V LVTTL,8
+timing40102,5,busy,W6,output,PIO12：LED D5,3.3-V LVTTL,8
+timing40102,5,phase[0],W8,output,PIO13：LED D6,3.3-V LVTTL,8
+timing40102,5,phase[1],P1,output,PIO14：LED D7,3.3-V LVTTL,8

@@ -1,0 +1,13 @@
+﻿Revision,模式,信号,FPGA引脚,方向,面板或接口,IO标准,输出驱动(mA)
+decoder240102,5,A,N1,input,PIO0：按键1开关,3.3-V LVTTL,
+decoder240102,5,B,R1,input,PIO1：按键2开关,3.3-V LVTTL,
+decoder240102,5,F0,U2,output,PIO8：LED D1,3.3-V LVTTL,8
+decoder240102,5,F1,W2,output,PIO9：LED D2,3.3-V LVTTL,8
+decoder240102,5,F2,AA3,output,PIO10：LED D3,3.3-V LVTTL,8
+decoder240102,5,F3,AB5,output,PIO11：LED D4,3.3-V LVTTL,8
+decoder24_v0102,5,ba[0],N1,input,PIO0：按键1开关,3.3-V LVTTL,
+decoder24_v0102,5,ba[1],R1,input,PIO1：按键2开关,3.3-V LVTTL,
+decoder24_v0102,5,f[0],U2,output,PIO8：LED D1,3.3-V LVTTL,8
+decoder24_v0102,5,f[1],W2,output,PIO9：LED D2,3.3-V LVTTL,8
+decoder24_v0102,5,f[2],AA3,output,PIO10：LED D3,3.3-V LVTTL,8
+decoder24_v0102,5,f[3],AB5,output,PIO11：LED D4,3.3-V LVTTL,8

@@ -1,0 +1,60 @@
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE55F23C8
+set_global_assignment -name TOP_LEVEL_ENTITY LabReg0102
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files/LabReg0102
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 2
+set_global_assignment -name VERILOG_INPUT_VERSION VERILOG_2001
+set_global_assignment -name VERILOG_MACRO ALTERA_RESERVED_QIS
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
+set_global_assignment -name VERILOG_FILE "rtl/reg8_v0102.v"
+set_global_assignment -name BDF_FILE "schematic/LabReg0102.bdf"
+set_global_assignment -name BDF_FILE "schematic/Reg80102.bdf"
+
+
+set_global_assignment -name LAST_QUARTUS_VERSION "17.1.0 Lite Edition"
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_NO_OUTPUT_GND "AS INPUT TRI-STATED"
+set_global_assignment -name SDC_FILE constraints/board_io/LabReg0102.sdc
+set_location_assignment PIN_AB6 -to "CLK"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "CLK"
+set_location_assignment PIN_U2 -to "D[0]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "D[0]"
+set_location_assignment PIN_W2 -to "D[1]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "D[1]"
+set_location_assignment PIN_AA3 -to "D[2]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "D[2]"
+set_location_assignment PIN_AB5 -to "D[3]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "D[3]"
+set_location_assignment PIN_W6 -to "D[4]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "D[4]"
+set_location_assignment PIN_W8 -to "D[5]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "D[5]"
+set_location_assignment PIN_P1 -to "D[6]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "D[6]"
+set_location_assignment PIN_N2 -to "D[7]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "D[7]"
+set_location_assignment PIN_U1 -to "Q[0]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "Q[0]"
+set_location_assignment PIN_R2 -to "Q[1]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "Q[1]"
+set_location_assignment PIN_W1 -to "Q[2]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "Q[2]"
+set_location_assignment PIN_V2 -to "Q[3]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "Q[3]"
+set_location_assignment PIN_AA1 -to "Q[4]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "Q[4]"
+set_location_assignment PIN_Y2 -to "Q[5]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "Q[5]"
+set_location_assignment PIN_AA5 -to "Q[6]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "Q[6]"
+set_location_assignment PIN_AA4 -to "Q[7]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "Q[7]"
+
+
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to "Q[0]"
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to "Q[1]"
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to "Q[2]"
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to "Q[3]"
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to "Q[4]"
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to "Q[5]"
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to "Q[6]"
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to "Q[7]"

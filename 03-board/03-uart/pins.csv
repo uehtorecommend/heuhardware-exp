@@ -1,0 +1,11 @@
+﻿Revision,模式,信号,FPGA引脚,方向,面板或接口,IO标准,输出驱动(mA)
+uart_test0102,5,clk,B11,input,CLK20,3.3-V LVTTL,
+uart_test0102,5,rst_n,N1,input,PIO0：按键1开关,3.3-V LVTTL,
+uart_test0102,5,uart_rx,AA14,input,外设参考工程接口,3.3-V LVTTL,
+uart_test0102,5,uart_tx,AB15,output,外设参考工程接口,3.3-V LVTTL,8
+uart_board0102,5,reset,N1,input,PIO0：按键1开关,3.3-V LVTTL,
+uart_board0102,5,rx,AA14,input,外设参考工程接口,3.3-V LVTTL,
+uart_board0102,5,tx,AB15,output,外设参考工程接口,3.3-V LVTTL,8
+uart_board0102,5,overflow,U2,output,PIO8：LED D1,3.3-V LVTTL,8
+uart_board0102,5,frame_error,W2,output,PIO9：LED D2,3.3-V LVTTL,8
+uart_board0102,5,clk20,B11,input,CLK20,3.3-V LVTTL,

@@ -1,0 +1,66 @@
+﻿Revision,模式,信号,FPGA引脚,方向,面板或接口,IO标准,输出驱动(mA)
+ALU0102,1,A[0],N1,input,PIO0：按键1 HEX，在数码管1显示,3.3-V LVTTL,
+ALU0102,1,A[1],R1,input,PIO1：按键1 HEX，在数码管1显示,3.3-V LVTTL,
+ALU0102,1,A[2],V1,input,PIO2：按键1 HEX，在数码管1显示,3.3-V LVTTL,
+ALU0102,1,A[3],Y1,input,PIO3：按键1 HEX，在数码管1显示,3.3-V LVTTL,
+ALU0102,1,A[4],AB3,input,PIO4：按键2 HEX，在数码管2显示,3.3-V LVTTL,
+ALU0102,1,A[5],AA6,input,PIO5：按键2 HEX，在数码管2显示,3.3-V LVTTL,
+ALU0102,1,A[6],Y7,input,PIO6：按键2 HEX，在数码管2显示,3.3-V LVTTL,
+ALU0102,1,A[7],AB6,input,PIO7：按键2 HEX，在数码管2显示,3.3-V LVTTL,
+ALU0102,1,B[0],U2,input,PIO8：按键3 HEX，在数码管3显示,3.3-V LVTTL,
+ALU0102,1,B[1],W2,input,PIO9：按键3 HEX，在数码管3显示,3.3-V LVTTL,
+ALU0102,1,B[2],AA3,input,PIO10：按键3 HEX，在数码管3显示,3.3-V LVTTL,
+ALU0102,1,B[3],AB5,input,PIO11：按键3 HEX，在数码管3显示,3.3-V LVTTL,
+ALU0102,1,B[4],W6,input,PIO12：按键4 HEX，在数码管4显示,3.3-V LVTTL,
+ALU0102,1,B[5],W8,input,PIO13：按键4 HEX，在数码管4显示,3.3-V LVTTL,
+ALU0102,1,B[6],P1,input,PIO14：按键4 HEX，在数码管4显示,3.3-V LVTTL,
+ALU0102,1,B[7],N2,input,PIO15：按键4 HEX，在数码管4显示,3.3-V LVTTL,
+ALU0102,1,F[0],U1,output,PIO16：数码管5，HEX,3.3-V LVTTL,8
+ALU0102,1,F[1],R2,output,PIO17：数码管5，HEX,3.3-V LVTTL,8
+ALU0102,1,F[2],W1,output,PIO18：数码管5，HEX,3.3-V LVTTL,8
+ALU0102,1,F[3],V2,output,PIO19：数码管5，HEX,3.3-V LVTTL,8
+ALU0102,1,F[4],AA1,output,PIO20：数码管6，HEX,3.3-V LVTTL,8
+ALU0102,1,F[5],Y2,output,PIO21：数码管6，HEX,3.3-V LVTTL,8
+ALU0102,1,F[6],AA5,output,PIO22：数码管6，HEX,3.3-V LVTTL,8
+ALU0102,1,F[7],AA4,output,PIO23：数码管6，HEX,3.3-V LVTTL,8
+ALU0102,1,M,P2,input,PIO48：按键7开关,3.3-V LVTTL,
+ALU0102,1,CN,M2,input,PIO49：按键8开关,3.3-V LVTTL,
+ALU0102,1,CN4,V11,output,PIO32：LED D1,3.3-V LVTTL,8
+ALU0102,1,AEQB,Y10,output,PIO33：LED D2,3.3-V LVTTL,8
+ALU0102,1,S[0],G4,input,DOUT1,3.3-V LVTTL,
+ALU0102,1,S[1],H4,input,DOUT2,3.3-V LVTTL,
+ALU0102,1,S[2],J4,input,DOUT3,3.3-V LVTTL,
+ALU0102,1,S[3],J3,input,DOUT4,3.3-V LVTTL,
+alu181_80102,1,a[0],N1,input,PIO0：按键1 HEX，在数码管1显示,3.3-V LVTTL,
+alu181_80102,1,a[1],R1,input,PIO1：按键1 HEX，在数码管1显示,3.3-V LVTTL,
+alu181_80102,1,a[2],V1,input,PIO2：按键1 HEX，在数码管1显示,3.3-V LVTTL,
+alu181_80102,1,a[3],Y1,input,PIO3：按键1 HEX，在数码管1显示,3.3-V LVTTL,
+alu181_80102,1,a[4],AB3,input,PIO4：按键2 HEX，在数码管2显示,3.3-V LVTTL,
+alu181_80102,1,a[5],AA6,input,PIO5：按键2 HEX，在数码管2显示,3.3-V LVTTL,
+alu181_80102,1,a[6],Y7,input,PIO6：按键2 HEX，在数码管2显示,3.3-V LVTTL,
+alu181_80102,1,a[7],AB6,input,PIO7：按键2 HEX，在数码管2显示,3.3-V LVTTL,
+alu181_80102,1,b[0],U2,input,PIO8：按键3 HEX，在数码管3显示,3.3-V LVTTL,
+alu181_80102,1,b[1],W2,input,PIO9：按键3 HEX，在数码管3显示,3.3-V LVTTL,
+alu181_80102,1,b[2],AA3,input,PIO10：按键3 HEX，在数码管3显示,3.3-V LVTTL,
+alu181_80102,1,b[3],AB5,input,PIO11：按键3 HEX，在数码管3显示,3.3-V LVTTL,
+alu181_80102,1,b[4],W6,input,PIO12：按键4 HEX，在数码管4显示,3.3-V LVTTL,
+alu181_80102,1,b[5],W8,input,PIO13：按键4 HEX，在数码管4显示,3.3-V LVTTL,
+alu181_80102,1,b[6],P1,input,PIO14：按键4 HEX，在数码管4显示,3.3-V LVTTL,
+alu181_80102,1,b[7],N2,input,PIO15：按键4 HEX，在数码管4显示,3.3-V LVTTL,
+alu181_80102,1,f[0],U1,output,PIO16：数码管5，HEX,3.3-V LVTTL,8
+alu181_80102,1,f[1],R2,output,PIO17：数码管5，HEX,3.3-V LVTTL,8
+alu181_80102,1,f[2],W1,output,PIO18：数码管5，HEX,3.3-V LVTTL,8
+alu181_80102,1,f[3],V2,output,PIO19：数码管5，HEX,3.3-V LVTTL,8
+alu181_80102,1,f[4],AA1,output,PIO20：数码管6，HEX,3.3-V LVTTL,8
+alu181_80102,1,f[5],Y2,output,PIO21：数码管6，HEX,3.3-V LVTTL,8
+alu181_80102,1,f[6],AA5,output,PIO22：数码管6，HEX,3.3-V LVTTL,8
+alu181_80102,1,f[7],AA4,output,PIO23：数码管6，HEX,3.3-V LVTTL,8
+alu181_80102,1,m,P2,input,PIO48：按键7开关,3.3-V LVTTL,
+alu181_80102,1,cn,M2,input,PIO49：按键8开关,3.3-V LVTTL,
+alu181_80102,1,cn8,V11,output,PIO32：LED D1,3.3-V LVTTL,8
+alu181_80102,1,aeqb,Y10,output,PIO33：LED D2,3.3-V LVTTL,8
+alu181_80102,1,carry,AB14,output,PIO34：LED D3,3.3-V LVTTL,8
+alu181_80102,1,s[0],G4,input,DOUT1,3.3-V LVTTL,
+alu181_80102,1,s[1],H4,input,DOUT2,3.3-V LVTTL,
+alu181_80102,1,s[2],J4,input,DOUT3,3.3-V LVTTL,
+alu181_80102,1,s[3],J3,input,DOUT4,3.3-V LVTTL,

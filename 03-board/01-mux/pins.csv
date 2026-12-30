@@ -1,0 +1,49 @@
+﻿Revision,模式,信号,FPGA引脚,方向,面板或接口,IO标准,输出驱动(mA)
+mux21a0102,5,a,W22,input,CLKB0,3.3-V LVTTL,
+mux21a0102,5,b,W21,input,CLKB1,3.3-V LVTTL,
+mux21a0102,5,s,N1,input,PIO0：按键1开关,3.3-V LVTTL,
+mux21a0102,5,y,AA8,output,DBT1,3.3-V LVTTL,8
+mux8_8_board0102,0,clock,AB6,input,PIO7：按键8开关,3.3-V LVTTL,
+mux8_8_board0102,0,reset,AA6,input,PIO5：按键6开关,3.3-V LVTTL,
+mux8_8_board0102,0,write_en,Y7,input,PIO6：按键7开关,3.3-V LVTTL,
+mux8_8_board0102,0,sel[0],V1,input,PIO2：按键3开关,3.3-V LVTTL,
+mux8_8_board0102,0,sel[1],Y1,input,PIO3：按键4开关,3.3-V LVTTL,
+mux8_8_board0102,0,sel[2],AB3,input,PIO4：按键5开关,3.3-V LVTTL,
+mux8_8_board0102,0,data[0],U2,input,PIO8：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+mux8_8_board0102,0,data[1],W2,input,PIO9：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+mux8_8_board0102,0,data[2],AA3,input,PIO10：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+mux8_8_board0102,0,data[3],AB5,input,PIO11：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+mux8_8_board0102,0,data[4],W6,input,PIO12：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+mux8_8_board0102,0,data[5],W8,input,PIO13：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+mux8_8_board0102,0,data[6],P1,input,PIO14：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+mux8_8_board0102,0,data[7],N2,input,PIO15：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+mux8_8_board0102,0,q[0],U1,output,PIO16：数码管1，HEX,3.3-V LVTTL,8
+mux8_8_board0102,0,q[1],R2,output,PIO17：数码管1，HEX,3.3-V LVTTL,8
+mux8_8_board0102,0,q[2],W1,output,PIO18：数码管1，HEX,3.3-V LVTTL,8
+mux8_8_board0102,0,q[3],V2,output,PIO19：数码管1，HEX,3.3-V LVTTL,8
+mux8_8_board0102,0,q[4],AA1,output,PIO20：数码管2，HEX,3.3-V LVTTL,8
+mux8_8_board0102,0,q[5],Y2,output,PIO21：数码管2，HEX,3.3-V LVTTL,8
+mux8_8_board0102,0,q[6],AA5,output,PIO22：数码管2，HEX,3.3-V LVTTL,8
+mux8_8_board0102,0,q[7],AA4,output,PIO23：数码管2，HEX,3.3-V LVTTL,8
+mux81_board0102,0,clock,AB6,input,PIO7：按键8开关,3.3-V LVTTL,
+mux81_board0102,0,reset,AA6,input,PIO5：按键6开关,3.3-V LVTTL,
+mux81_board0102,0,write_en,Y7,input,PIO6：按键7开关,3.3-V LVTTL,
+mux81_board0102,0,sel[0],V1,input,PIO2：按键3开关,3.3-V LVTTL,
+mux81_board0102,0,sel[1],Y1,input,PIO3：按键4开关,3.3-V LVTTL,
+mux81_board0102,0,sel[2],AB3,input,PIO4：按键5开关,3.3-V LVTTL,
+mux81_board0102,0,data[0],U2,input,PIO8：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+mux81_board0102,0,data[1],W2,input,PIO9：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+mux81_board0102,0,data[2],AA3,input,PIO10：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+mux81_board0102,0,data[3],AB5,input,PIO11：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+mux81_board0102,0,data[4],W6,input,PIO12：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+mux81_board0102,0,data[5],W8,input,PIO13：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+mux81_board0102,0,data[6],P1,input,PIO14：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+mux81_board0102,0,data[7],N2,input,PIO15：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+mux81_board0102,0,q[0],U1,output,PIO16：数码管1，HEX,3.3-V LVTTL,8
+mux81_board0102,0,q[1],R2,output,PIO17：数码管1，HEX,3.3-V LVTTL,8
+mux81_board0102,0,q[2],W1,output,PIO18：数码管1，HEX,3.3-V LVTTL,8
+mux81_board0102,0,q[3],V2,output,PIO19：数码管1，HEX,3.3-V LVTTL,8
+mux81_board0102,0,q[4],AA1,output,PIO20：数码管2，HEX,3.3-V LVTTL,8
+mux81_board0102,0,q[5],Y2,output,PIO21：数码管2，HEX,3.3-V LVTTL,8
+mux81_board0102,0,q[6],AA5,output,PIO22：数码管2，HEX,3.3-V LVTTL,8
+mux81_board0102,0,q[7],AA4,output,PIO23：数码管2，HEX,3.3-V LVTTL,8

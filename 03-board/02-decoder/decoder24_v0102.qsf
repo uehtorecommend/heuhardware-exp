@@ -1,0 +1,33 @@
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE55F23C8
+set_global_assignment -name TOP_LEVEL_ENTITY decoder24_v0102
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files/decoder24_v0102
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 2
+set_global_assignment -name VERILOG_INPUT_VERSION VERILOG_2001
+set_global_assignment -name VERILOG_MACRO ALTERA_RESERVED_QIS
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
+set_global_assignment -name VERILOG_FILE "rtl/decoder24_v0102.v"
+set_global_assignment -name BDF_FILE "schematic/decoder240102.bdf"
+
+
+set_global_assignment -name LAST_QUARTUS_VERSION "17.1.0 Lite Edition"
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_NO_OUTPUT_GND "AS INPUT TRI-STATED"
+set_global_assignment -name SDC_FILE constraints/board_io/decoder24_v0102.sdc
+set_location_assignment PIN_N1 -to "ba[0]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "ba[0]"
+set_location_assignment PIN_R1 -to "ba[1]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "ba[1]"
+set_location_assignment PIN_U2 -to "f[0]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "f[0]"
+set_location_assignment PIN_W2 -to "f[1]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "f[1]"
+set_location_assignment PIN_AA3 -to "f[2]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "f[2]"
+set_location_assignment PIN_AB5 -to "f[3]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "f[3]"
+
+
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to "f[0]"
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to "f[1]"
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to "f[2]"
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to "f[3]"

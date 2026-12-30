@@ -1,0 +1,79 @@
+﻿Revision,模式,信号,FPGA引脚,方向,面板或接口,IO标准,输出驱动(mA)
+ROM0102,0,clock,AB6,input,PIO7：按键8开关,3.3-V LVTTL,
+ROM0102,0,address[0],U2,input,PIO8：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+ROM0102,0,address[1],W2,input,PIO9：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+ROM0102,0,address[2],AA3,input,PIO10：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+ROM0102,0,address[3],AB5,input,PIO11：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+ROM0102,0,address[4],W6,input,PIO12：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+ROM0102,0,address[5],W8,input,PIO13：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+ROM0102,0,q[0],U1,output,PIO16：数码管1，HEX,3.3-V LVTTL,8
+ROM0102,0,q[1],R2,output,PIO17：数码管1，HEX,3.3-V LVTTL,8
+ROM0102,0,q[2],W1,output,PIO18：数码管1，HEX,3.3-V LVTTL,8
+ROM0102,0,q[3],V2,output,PIO19：数码管1，HEX,3.3-V LVTTL,8
+ROM0102,0,q[4],AA1,output,PIO20：数码管2，HEX,3.3-V LVTTL,8
+ROM0102,0,q[5],Y2,output,PIO21：数码管2，HEX,3.3-V LVTTL,8
+ROM0102,0,q[6],AA5,output,PIO22：数码管2，HEX,3.3-V LVTTL,8
+ROM0102,0,q[7],AA4,output,PIO23：数码管2，HEX,3.3-V LVTTL,8
+ROM0102,0,q[8],Y6,output,PIO24：数码管3，HEX,3.3-V LVTTL,8
+ROM0102,0,q[9],V6,output,PIO25：数码管3，HEX,3.3-V LVTTL,8
+ROM0102,0,q[10],Y8,output,PIO26：数码管3，HEX,3.3-V LVTTL,8
+ROM0102,0,q[11],W7,output,PIO27：数码管3，HEX,3.3-V LVTTL,8
+ROM0102,0,q[12],AB7,output,PIO28：数码管4，HEX,3.3-V LVTTL,8
+ROM0102,0,q[13],AA7,output,PIO29：数码管4，HEX,3.3-V LVTTL,8
+ROM0102,0,q[14],AB9,output,PIO30：数码管4，HEX,3.3-V LVTTL,8
+ROM0102,0,q[15],AA9,output,PIO31：数码管4，HEX,3.3-V LVTTL,8
+ROM0102,0,q[16],V11,output,PIO32：数码管5，HEX,3.3-V LVTTL,8
+ROM0102,0,q[17],Y10,output,PIO33：数码管5，HEX,3.3-V LVTTL,8
+ROM0102,0,q[18],AB14,output,PIO34：数码管5，HEX,3.3-V LVTTL,8
+ROM0102,0,q[19],AA13,output,PIO35：数码管5，HEX,3.3-V LVTTL,8
+ROM0102,0,q[20],T16,output,PIO36：数码管6，HEX,3.3-V LVTTL,8
+ROM0102,0,q[21],AA15,output,PIO37：数码管6，HEX,3.3-V LVTTL,8
+ROM0102,0,q[22],W17,output,PIO38：数码管6，HEX,3.3-V LVTTL,8
+ROM0102,0,q[23],Y17,output,PIO39：数码管6，HEX,3.3-V LVTTL,8
+rom64x240102,0,clock,AB6,input,PIO7：按键8开关,3.3-V LVTTL,
+rom64x240102,0,address[0],U2,input,PIO8：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+rom64x240102,0,address[1],W2,input,PIO9：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+rom64x240102,0,address[2],AA3,input,PIO10：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+rom64x240102,0,address[3],AB5,input,PIO11：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+rom64x240102,0,address[4],W6,input,PIO12：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+rom64x240102,0,address[5],W8,input,PIO13：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+rom64x240102,0,q[0],U1,output,PIO16：数码管1，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[1],R2,output,PIO17：数码管1，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[2],W1,output,PIO18：数码管1，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[3],V2,output,PIO19：数码管1，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[4],AA1,output,PIO20：数码管2，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[5],Y2,output,PIO21：数码管2，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[6],AA5,output,PIO22：数码管2，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[7],AA4,output,PIO23：数码管2，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[8],Y6,output,PIO24：数码管3，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[9],V6,output,PIO25：数码管3，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[10],Y8,output,PIO26：数码管3，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[11],W7,output,PIO27：数码管3，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[12],AB7,output,PIO28：数码管4，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[13],AA7,output,PIO29：数码管4，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[14],AB9,output,PIO30：数码管4，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[15],AA9,output,PIO31：数码管4，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[16],V11,output,PIO32：数码管5，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[17],Y10,output,PIO33：数码管5，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[18],AB14,output,PIO34：数码管5，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[19],AA13,output,PIO35：数码管5，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[20],T16,output,PIO36：数码管6，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[21],AA15,output,PIO37：数码管6，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[22],W17,output,PIO38：数码管6，HEX,3.3-V LVTTL,8
+rom64x240102,0,q[23],Y17,output,PIO39：数码管6，HEX,3.3-V LVTTL,8
+rom_1port_ip0102,0,clock,AB6,input,PIO7：按键8开关,3.3-V LVTTL,
+rom_1port_ip0102,0,address[0],U2,input,PIO8：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+rom_1port_ip0102,0,address[1],W2,input,PIO9：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+rom_1port_ip0102,0,address[2],AA3,input,PIO10：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+rom_1port_ip0102,0,address[3],AB5,input,PIO11：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+rom_1port_ip0102,0,address[4],W6,input,PIO12：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+rom_1port_ip0102,0,address[5],W8,input,PIO13：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+rom_1port_ip0102,0,q[0],U1,output,PIO16：数码管1，HEX,3.3-V LVTTL,8
+rom_1port_ip0102,0,q[1],R2,output,PIO17：数码管1，HEX,3.3-V LVTTL,8
+rom_1port_ip0102,0,q[2],W1,output,PIO18：数码管1，HEX,3.3-V LVTTL,8
+rom_1port_ip0102,0,q[3],V2,output,PIO19：数码管1，HEX,3.3-V LVTTL,8
+rom_1port_ip0102,0,q[4],AA1,output,PIO20：数码管2，HEX,3.3-V LVTTL,8
+rom_1port_ip0102,0,q[5],Y2,output,PIO21：数码管2，HEX,3.3-V LVTTL,8
+rom_1port_ip0102,0,q[6],AA5,output,PIO22：数码管2，HEX,3.3-V LVTTL,8
+rom_1port_ip0102,0,q[7],AA4,output,PIO23：数码管2，HEX,3.3-V LVTTL,8
+rom_1port_ip0102,0,clken,Y7,input,PIO6：按键7开关,3.3-V LVTTL,

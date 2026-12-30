@@ -1,0 +1,35 @@
+﻿Revision,模式,信号,FPGA引脚,方向,面板或接口,IO标准,输出驱动(mA)
+LabReg0102,0,CLK,AB6,input,PIO7：按键8开关,3.3-V LVTTL,
+LabReg0102,0,D[0],U2,input,PIO8：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+LabReg0102,0,D[1],W2,input,PIO9：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+LabReg0102,0,D[2],AA3,input,PIO10：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+LabReg0102,0,D[3],AB5,input,PIO11：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+LabReg0102,0,D[4],W6,input,PIO12：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+LabReg0102,0,D[5],W8,input,PIO13：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+LabReg0102,0,D[6],P1,input,PIO14：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+LabReg0102,0,D[7],N2,input,PIO15：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+LabReg0102,0,Q[0],U1,output,PIO16：数码管1，HEX,3.3-V LVTTL,8
+LabReg0102,0,Q[1],R2,output,PIO17：数码管1，HEX,3.3-V LVTTL,8
+LabReg0102,0,Q[2],W1,output,PIO18：数码管1，HEX,3.3-V LVTTL,8
+LabReg0102,0,Q[3],V2,output,PIO19：数码管1，HEX,3.3-V LVTTL,8
+LabReg0102,0,Q[4],AA1,output,PIO20：数码管2，HEX,3.3-V LVTTL,8
+LabReg0102,0,Q[5],Y2,output,PIO21：数码管2，HEX,3.3-V LVTTL,8
+LabReg0102,0,Q[6],AA5,output,PIO22：数码管2，HEX,3.3-V LVTTL,8
+LabReg0102,0,Q[7],AA4,output,PIO23：数码管2，HEX,3.3-V LVTTL,8
+reg8_v0102,0,clock,AB6,input,PIO7：按键8开关,3.3-V LVTTL,
+reg8_v0102,0,d[0],U2,input,PIO8：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+reg8_v0102,0,d[1],W2,input,PIO9：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+reg8_v0102,0,d[2],AA3,input,PIO10：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+reg8_v0102,0,d[3],AB5,input,PIO11：按键1 HEX，在D4-D1显示,3.3-V LVTTL,
+reg8_v0102,0,d[4],W6,input,PIO12：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+reg8_v0102,0,d[5],W8,input,PIO13：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+reg8_v0102,0,d[6],P1,input,PIO14：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+reg8_v0102,0,d[7],N2,input,PIO15：按键2 HEX，在D8-D5显示,3.3-V LVTTL,
+reg8_v0102,0,q[0],U1,output,PIO16：数码管1，HEX,3.3-V LVTTL,8
+reg8_v0102,0,q[1],R2,output,PIO17：数码管1，HEX,3.3-V LVTTL,8
+reg8_v0102,0,q[2],W1,output,PIO18：数码管1，HEX,3.3-V LVTTL,8
+reg8_v0102,0,q[3],V2,output,PIO19：数码管1，HEX,3.3-V LVTTL,8
+reg8_v0102,0,q[4],AA1,output,PIO20：数码管2，HEX,3.3-V LVTTL,8
+reg8_v0102,0,q[5],Y2,output,PIO21：数码管2，HEX,3.3-V LVTTL,8
+reg8_v0102,0,q[6],AA5,output,PIO22：数码管2，HEX,3.3-V LVTTL,8
+reg8_v0102,0,q[7],AA4,output,PIO23：数码管2，HEX,3.3-V LVTTL,8
