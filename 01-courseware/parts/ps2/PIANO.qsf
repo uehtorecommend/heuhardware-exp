@@ -1,0 +1,86 @@
+# -------------------------------------------------------------------------- #
+#
+# Copyright (C) 1991-2009 Altera Corporation
+# Your use of Altera Corporation's design tools, logic functions
+# and other software and tools, and its AMPP partner logic
+# functions, and any output files from any of the foregoing
+# (including device programming or simulation files), and any
+# associated documentation or information are expressly subject
+# to the terms and conditions of the Altera Program License
+# Subscription Agreement, Altera MegaCore Function License
+# Agreement, or other applicable license agreement, including,
+# without limitation, that your use is for the sole purpose of
+# programming logic devices manufactured by Altera and sold by
+# Altera or its authorized distributors.  Please refer to the
+# applicable agreement for further details.
+#
+# -------------------------------------------------------------------------- #
+#
+# Quartus II
+# Version 9.0 Build 132 02/25/2009 SJ Full Version
+# Date created = 06:01:00  December 21, 2009
+#
+# -------------------------------------------------------------------------- #
+#
+# Notes:
+#
+# 1) The default values for assignments are stored in the file:
+#		PIANO_assignment_defaults.qdf
+#    If this file doesn't exist, see file:
+#		assignment_defaults.qdf
+#
+# 2) Altera recommends that you do not modify this file. This
+#    file is updated automatically by the Quartus II software
+#    and any changes you make may be lost or overwritten.
+#
+# -------------------------------------------------------------------------- #
+
+
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE55F23C8
+set_global_assignment -name TOP_LEVEL_ENTITY PIANO
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 9.0
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "06:01:00  DECEMBER 21, 2009"
+set_global_assignment -name LAST_QUARTUS_VERSION 13.1
+set_global_assignment -name USE_GENERATED_PHYSICAL_CONSTRAINTS OFF -section_id eda_blast_fpga
+set_global_assignment -name BDF_FILE PIANO.bdf
+set_global_assignment -name VHDL_FILE ps2_mouse9.vhd
+set_global_assignment -name VHDL_FILE PS2.vhd
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+set_global_assignment -name LL_ROOT_REGION ON -section_id "Root Region"
+set_global_assignment -name LL_MEMBER_STATE LOCKED -section_id "Root Region"
+set_global_assignment -name QIP_FILE PLL20.qip
+set_global_assignment -name VHDL_FILE DECL7S.vhd
+set_global_assignment -name VERILOG_FILE PIANO1.v
+set_global_assignment -name VHDL_FILE PS2_PIANO.vhd
+set_global_assignment -name VERILOG_FILE CODE3.v
+set_global_assignment -name VERILOG_FILE SPKER.v
+set_global_assignment -name VERILOG_FILE F_CODE.v
+set_global_assignment -name CYCLONEII_RESERVE_NCEO_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_location_assignment PIN_U1 -to CD[0]
+set_location_assignment PIN_R2 -to CD[1]
+set_location_assignment PIN_W1 -to CD[2]
+set_location_assignment PIN_V2 -to CD[3]
+set_global_assignment -name TIMEQUEST_MULTICORNER_ANALYSIS ON
+set_global_assignment -name TIMEQUEST_DO_CCPP_REMOVAL ON
+set_global_assignment -name USE_CONFIGURATION_DEVICE OFF
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "2.5 V"
+set_location_assignment PIN_B11 -to CLK
+set_location_assignment PIN_W7 -to CODE[7]
+set_location_assignment PIN_Y8 -to CODE[6]
+set_location_assignment PIN_V6 -to CODE[5]
+set_location_assignment PIN_Y6 -to CODE[4]
+set_location_assignment PIN_AA4 -to CODE[3]
+set_location_assignment PIN_AA5 -to CODE[2]
+set_location_assignment PIN_Y2 -to CODE[1]
+set_location_assignment PIN_AA1 -to CODE[0]
+set_location_assignment PIN_U2 -to H
+set_location_assignment PIN_L22 -to PS2CLK
+set_location_assignment PIN_L21 -to PS2DATA
+set_location_assignment PIN_N1 -to RST
+set_location_assignment PIN_C20 -to SPK
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
