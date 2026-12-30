@@ -2,7 +2,15 @@
 
 [总目录](../README.md) · [实验目录](../02-labs/) · [上板说明](../03-board/)
 
-## 只读波形
+## 先找时间
+
+打开 [index.html](../index.html) → 选实验编号 → 点时间。自己指定时刻时只填数字，点“定位”或按回车。进入波形页后，看橙色虚线和每个信号最右边的值。
+
+![选 1.1，再定位到 535 ns，核对 y 的读数](time-guide.png)
+
+[查看 35 组波形的推荐时刻](../02-labs/review.md) · [在 Quartus 结果窗口找时间](../01-courseware/01-二选一选择器.pdf#page=18)
+
+## 波形实验台的其他操作
 
 下载完整仓库，在文件管理器中双击 [waves.html](waves.html)。GitHub 的文件页只显示源码。如果只保存这一个 HTML，35 组波形、讲解和自测仍可离线查看，跳转到 QPF 目录和原文件需要保留仓库结构。
 
@@ -70,4 +78,4 @@ python 05-tools/build_board.py --revision computer_schematic_board0102
 
 ## 更新离线阅读页
 
-直接阅读时，双击仓库根目录的 [index.html](../index.html) 即可。若修改过 Markdown 教程，希望同步到阅读页，可在装有 `markdown-it-py==4.0.0` 的 Python 环境中执行 `python 05-tools/update_reader.py`。加上 `--check` 只检查页面是否同步。[更新脚本](update_reader.py)仅替换阅读页内的文档区，不会改写 Markdown、工程或波形。
+直接阅读时，双击仓库根目录的 [index.html](../index.html) 即可。若修改过 Markdown 教程，希望同步到阅读页，可在装有 `markdown-it-py==4.0.0` 的 Python 环境中执行 `python 05-tools/update_reader.py`。加上 `--check` 只检查页面是否同步。[更新脚本](update_reader.py)会同步阅读页正文和首页的推荐时间，保留 Markdown、工程和波形原文件。

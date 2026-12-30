@@ -200,6 +200,32 @@ main{padding-top:22px}
 .reading{border-left:1px solid var(--line);background:#fff}
 .reading h2{font-size:20px;color:var(--ink)}
 @media(max-width:640px){.keypoints{padding:14px 13px}.tryline{display:block}.tryline strong{margin-right:8px}#points button{display:block;padding:7px 10px}#points span{display:inline-block;margin-right:8px}#takeaway{font-size:16px}#points b{font-size:16px}#refs{font-size:13px}}
+.quickTime{display:flex;align-items:center;gap:12px;padding:11px 15px;background:#f3faf7;border-bottom:1px solid #d7e7e3;font:15px var(--ui);flex-wrap:wrap}
+.quickTime strong{font-weight:550;color:#0c584f}
+#keyTimes{display:flex;gap:7px}
+#keyTimes button{font:600 15px var(--mono);min-height:38px;padding:6px 12px;color:#006654;border-color:#aed1c5;background:white}
+#keyTimes button:hover{border-color:#006654}
+#keyTimes button[aria-pressed=true]{background:#006956;color:white;border-color:#006956}
+.seekHere{display:flex;align-items:center;gap:8px;margin-left:auto}
+.seekHere .clock{display:flex;align-items:center;gap:7px;font:15px var(--ui);color:#65471a;white-space:nowrap}
+.seekHere input{width:122px;min-height:38px}
+#locate{background:#fff4de;color:#874109;border:1px solid #cd9b58;min-height:38px;font:550 15px var(--ui)}
+#locate:hover{background:#fee7b9}
+#timeMessage{width:100%;text-align:right;color:#93350e;font:14px/1.5 var(--ui)}
+#timeMessage:empty{display:none}
+.timeHint{font:15px/1.55 var(--ui);margin:0 0 0 auto;color:#6b4a17}
+#graph text{font-variant-numeric:tabular-nums}
+@media(max-width:1220px){.timeHint{display:none}}
+@media(max-width:1050px){.quickTime{gap:8px}.quickTime strong{font-size:14px}.seekHere{gap:6px}.seekHere input{width:100px}}
+@media(max-width:705px){
+ .quickTime{padding:10px 11px;gap:9px 8px}
+ #keyTimes button{font-size:14px;padding-inline:9px}
+ .seekHere{width:100%;margin:0;gap:9px}.seekHere .clock{flex:1;min-width:0;font-size:14px}
+ .seekHere input{flex:1;min-width:0}
+ #timeMessage{text-align:left}.quickTime strong{font-size:14px}
+}
+@media(max-width:370px){#keyTimes{gap:5px}#keyTimes button{font-size:13px;padding-inline:6px}.quickTime{padding:9px;gap:7px}.quickTime strong{font-size:13px}}
+@media print{.quickTime{display:none}}
 </style>
 </head>
 <body>
@@ -216,18 +242,23 @@ main{padding-top:22px}
 <h1 id="heading"></h1>
 <div class="intro"><p id="sub"></p><div class="navstep"><button id="prev">← 上一组</button><span id="counter"></span><button id="next">下一组 →</button></div></div>
 <section class="scope" aria-label="交互波形">
+<div class="quickTime">
+<strong>点时间</strong><div id="keyTimes" aria-label="推荐时刻"></div>
+<span class="timeHint">橙色虚线对应右侧读数</span>
+<div class="seekHere"><label class="clock">跳到<input type="text" id="time" inputmode="decimal" autocomplete="off" maxlength="28" aria-label="标尺时间，纳秒" aria-describedby="timeMessage">ns</label><button id="locate" type="button">定位</button></div>
+<div id="timeMessage" role="status"></div>
+</div>
 <div class="bar">
 <button class="primary" id="focus">讲解片段</button><button id="fit">全程</button>
 <button class="zoom" id="out" aria-label="缩小范围图像" title="缩小">−</button><button class="zoom" id="in" aria-label="放大范围图像" title="放大">+</button>
 <button id="all" aria-pressed="false">全部信号</button>
 <select id="radix" aria-label="显示进制"><option value="0">自动进制</option><option value="16">十六进制</option><option value="8">八进制</option><option value="10">十进制</option><option value="2">二进制</option></select>
-<label class="clock">标尺<input type="number" id="time" step="any" min="0" aria-label="标尺时间，纳秒">ns</label>
 </div>
 <div class="plot" id="plot" tabindex="0" role="region" aria-label="波形图。点击时间点读数，左右键切换信号边沿。"><svg id="graph" role="img" xmlns="http://www.w3.org/2000/svg"></svg></div>
 <div id="measure" aria-label="重点信号"></div>
 <div id="wideValues" aria-label="完整读数"></div>
 <div class="seeker"><button id="before" title="上一个变化时刻">‹ 前一沿</button><span id="lo"></span><input type="range" id="bar" min="0" step="1" aria-label="全程标尺"><span id="hi"></span><button id="after" title="下一个变化时刻">后一沿 ›</button></div>
-<div class="legend"><span class="dot" style="--c:var(--in)">输入</span><span class="dot" style="--c:var(--out)">输出</span><span class="dot" style="--c:var(--gold)">标尺</span><span id="base"></span><span class="help">点击图中读数，<kbd>←</kbd> <kbd>→</kbd> 按可见信号跳转</span></div>
+<div class="legend"><span class="dot" style="--c:var(--in)">输入</span><span class="dot" style="--c:var(--out)">输出</span><span class="dot" style="--c:var(--gold)">标尺</span><span id="base"></span><span class="help">最右列读数，<kbd>←</kbd> <kbd>→</kbd> 按可见信号跳转</span></div>
 </section>
 <section class="keypoints" id="keypoints" hidden>
 <div class="line"><h2>验收要点</h2><div id="refs"></div></div>
@@ -394,7 +425,7 @@ function loadHash(){
  const i=Math.max(0,cases.findIndex(c=>c.key===key));
  if(!visible.includes(i))setFilters('','全部',false);
  openCase(i,false);
- if(t!==undefined&&/^\d+(?:\.\d{1,3})?$/.test(t)&&+t*1000<=pick().endPS){
+ if(t!==undefined&&/^\d+(?:\.\d{1,3})?$/.test(t)&&Math.round(+t*1000)<=pick().endPS){
    const point=notes[key]?.steps.find(p=>p[0]===+t);
    goTime(+t,point?.[1]||[]);
  }
@@ -411,7 +442,8 @@ function openCase(i,write=true){
  $('jumpers').innerHTML=times.map(v=>'<button type="button" data-jump="'+v+'" title="标尺跳到 '+v+' ns">'+v+' ns</button>').join('')
  $('md').href='../index.html#'+c.lab.slice(3);window.styleLinks(document.querySelector('.files'));$('svg').href=c.folder+(c.slug==='waveform'?'wave':c.slug)+'.svg'
  $('vwf').href=c.folder+c.slug+'.vwf';$('vcd').href=c.folder+c.slug+'.vcd'
- $('bar').max=c.endPS;$('time').max=ns(c.endPS);$('radix').value='0';$('plot').scrollTop=0
+ $('keyTimes').innerHTML=notes[c.key].steps.map(([t])=>'<button type="button" data-when="'+t+'">'+t+' ns</button>').join('');
+ $('bar').max=c.endPS;$('radix').value='0';$('plot').scrollTop=0
  $('plot').scrollLeft=0
  if(write){try{history.replaceState(null,'','#'+c.key)}catch{location.hash=c.key}}
  updateList(true);focusSegment()
@@ -495,6 +527,8 @@ function draw(){
   }).join('')
   $('wideValues').innerHTML=expanded.length?'<h3>标尺处完整读数 · '+esc(ns(cur))+' ns</h3>'+expanded.map(([n,v])=>'<div><strong>'+esc(n)+'</strong><code data-bits="'+esc(v)+'">'+esc(v.replace(/(.)(?=(.{4})+$)/g,'$1 '))+'</code></div>').join(''):''
   for(const el of document.querySelectorAll('#jumpers button,#points button'))el.setAttribute('aria-pressed',String(Math.round(+(el.dataset.jump||el.dataset.point)*1000)===cur));
+  for(const el of document.querySelectorAll('#keyTimes button'))el.setAttribute('aria-pressed',String(Math.round(+el.dataset.when*1000)===cur));
+  $('timeMessage').textContent='';$('time').removeAttribute('aria-invalid');
   $('bar').value=String(cur);$('time').value=ns(cur);$('lo').textContent='0';$('hi').textContent=ns(c.endPS)+' ns'
   $('before').disabled=cur<=0;$('after').disabled=cur>=c.endPS
   $('all').textContent=useAll?'关键信号':'全部信号'
@@ -526,7 +560,7 @@ $('graph').addEventListener('pointermove',ev=>{if(ev.buttons===1&&$('graph').has
 $('plot').addEventListener('wheel',ev=>{if(!ev.shiftKey)return;ev.preventDefault();zoom(ev.deltaY<0?.65:1.5)},{passive:false})
 $('list').onclick=ev=>{const b=ev.target.closest('button[data-index]');if(b)openCase(+b.dataset.index)}
 $('jumpers').onclick=ev=>{
- const b=ev.target.closest('button[data-jump]');if(b)goTime(+b.dataset.jump);
+ const b=ev.target.closest('button[data-jump]');if(b)seekAt(+b.dataset.jump);
 };
 $('points').onclick=ev=>{
  const b=ev.target.closest('button[data-point]');if(!b)return;
@@ -544,8 +578,39 @@ $('focus').onclick=focusSegment;$('fit').onclick=()=>{left=0;right=pick().endPS;
 $('before').onclick=()=>edge(-1);$('after').onclick=()=>edge(1)
 $('out').onclick=()=>zoom(2);$('in').onclick=()=>zoom(.5)
 $('all').onclick=()=>{useAll=!useAll;$('plot').scrollTop=0;draw()}
-$('time').onchange=ev=>jump(Number(ev.target.value)*1000)
-$('time').onkeydown=ev=>{if(ev.key==='Enter'){ev.preventDefault();jump(Number(ev.target.value)*1000);ev.target.select()}}
+// Both local pages accept the same input. Internal timestamps are integer ps.
+function clockTime(raw,limitPS){
+ const s=String(raw).normalize('NFKC').trim().toLowerCase();
+ const m=/^(\d+(?:\.\d*)?|\.\d+)\s*(ps|ns|us|μs|ms|皮秒|纳秒|微秒|毫秒)?$/.exec(s);
+ const range='当前波形范围是 0–'+(limitPS/1000)+' ns';
+ if(!s)return {error:'先输入一个时刻，或点上面的时间按钮。'};
+ if(!m)return {error:'请输入非负数字，例如 535 或 31625.5。'};
+ const factor=({ps:1,ns:1000,us:1000000,'μs':1000000,ms:1000000000,'皮秒':1,'纳秒':1000,'微秒':1000000,'毫秒':1000000000})[m[2]||'ns'];
+ const n=Number(m[1])*factor;
+ if(!Number.isFinite(n)||n>limitPS+.000001)return {error:range+'，请换一个时刻。'};
+ if(Math.abs(n-Math.round(n))>.000001)return {error:'最小间隔为 0.001 ns，请缩短小数位。'};
+ return {ns:Math.round(n)/1000};
+}
+function seekAt(t){
+ const c=pick(),ptr=notes[c.key]?.steps.find(point=>point[0]===t);
+ $('timeMessage').textContent='';
+ $('time').removeAttribute('aria-invalid');
+ goTime(t,ptr?.[1]||[]);
+ try{history.replaceState(null,'','#'+c.key+'~'+t)}catch{}
+}
+function useInput(){
+ const chosen=clockTime($('time').value,pick().endPS);
+ if(chosen.error){
+   $('timeMessage').textContent=chosen.error;
+   $('time').setAttribute('aria-invalid','true');
+   $('time').focus();$('time').select();return
+ }
+ seekAt(chosen.ns);
+}
+$('keyTimes').onclick=e=>{const b=e.target.closest('button[data-when]');if(b)seekAt(+b.dataset.when)};
+$('locate').onclick=useInput;
+$('time').oninput=()=>{$('timeMessage').textContent='';$('time').removeAttribute('aria-invalid')};
+$('time').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();useInput();$('time').select()}};
 $('bar').oninput=ev=>jump(+ev.target.value)
 $('radix').onchange=draw;
 $('mobile').onchange=ev=>openCase(+ev.target.value)

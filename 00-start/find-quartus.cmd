@@ -1,6 +1,7 @@
 @echo off
 setlocal DisableDelayedExpansion
 set "pkg=Quartus-lite-17.1.0.590-windows.zip"
+set "tarball=Quartus-lite-17.1.0.590-windows.tar"
 set "hit="
 if defined QUARTUS_PACKAGE if exist "%QUARTUS_PACKAGE%" set "hit=%QUARTUS_PACKAGE%"
 if defined hit goto found
@@ -9,13 +10,18 @@ for %%D in ("%~dp0local" "%~dp0" "%~dp0.." "%USERPROFILE%\Downloads" "%USERPROFI
     for %%P in ("%%~fD\%pkg%") do set "hit=%%~fP"
     goto found
   )
+  if exist "%%~fD\%tarball%" (
+    for %%P in ("%%~fD\%tarball%") do set "hit=%%~fP"
+    goto found
+  )
   if exist "%%~fD\setup.bat" if exist "%%~fD\components\QuartusLiteSetup-17.1.0.590-windows.exe" (
     for %%P in ("%%~fD\setup.bat") do set "hit=%%~fP"
     goto found
   )
 )
-echo Package not found. Put "%pkg%" in 00-start\local
-echo or set QUARTUS_PACKAGE to its full path. See 00-start\README.md.
+echo No installer found. Open index.html and select the software download link.
+echo Put "%pkg%" or "%tarball%" in 00-start\local
+echo or set QUARTUS_PACKAGE to the installer path. See 00-start\README.md.
 if /I not "%~1"=="--check" pause
 exit /b 1
 

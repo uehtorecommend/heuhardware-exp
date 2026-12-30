@@ -26,19 +26,28 @@
 
 ---
 
-## 实验导航
+## 从这里开始
 
-[安装与第一次仿真](00-start/) · [课件与电子教材](01-courseware/) · [全部工程](02-labs/) · [引脚与上板](03-board/) · [报告模板](04-report/report-template.docx) · [离线工具](05-tools/)
+**[下载实验资料 ZIP](https://github.com/uehtorecommend/heuhardware-exp/archive/refs/heads/main.zip) → 全部解压 → 双击 `index.html`**　已下载的同学直接打开首页。资料包与安装包分开。
 
-第一次做实验，先打开 [1.1 二选一选择器](02-labs/01-mux/01-mux21/) 中的 `mux21a0102.qpf`。编译后打开 `waveform.vwf`，运行 `Simulation → Run Functional Simulation`，在 15 ns 和 535 ns 比较 y 选中了哪一路。
+| 我想做什么 | 最短路线 |
+|---|---|
+| **看波形时间** | 首页选实验 → 点时间 → 看橙色虚线和图右侧的读数。试试 `1.1` 的 `15 ns` 和 `535 ns`。**不用装软件**。 |
+| **下载软件** | 已有课程包，双击 `00-start\find-quartus.cmd` 定位。没有包，打开[官方 17.1 下载页](https://www.altera.com/downloads/fpga-development-tools/quartus-prime-lite-edition-design-software-version-17-1-windows) → `Multiple Download` → 下载 `.tar` 整包。 |
+| **自己跑一次** | 安装包解压 → `setup.bat` → 装好 Quartus、ModelSim 和 Cyclone IV → [打开 1.1 工程并仿真](00-start/)。 |
+
+![1.1 波形定位示意图，选实验、点 535 ns、在 y 这一行读数](05-tools/time-guide.png)
+
+**找其他时刻**　在首页选好实验，输入数字再点“定位”。例如选 `7.1`，输入 `38670`，看 `led`。在 Quartus 里操作请看[时间标线图解第 18 页](01-courseware/01-二选一选择器.pdf#page=18)。
+
+[软件安装与排错](00-start/) · [课件与教材](01-courseware/) · [33 个实验工程](02-labs/) · [验收要点与时间表](02-labs/review.md) · [引脚与上板](03-board/) · [报告模板](04-report/report-template.docx) · [离线工具](05-tools/)
+
+<details>
+<summary>看图对照 1.1 的两个时刻</summary>
 
 ![二选一选择器在 15 ns 和 535 ns 的两条选通路径](05-tools/mux-compare.png)
 
-下载整个仓库后，双击 [index.html](index.html) 可以离线读教程、查课件和按次课找工程。想直接看信号变化，打开[波形实验台](05-tools/waves.html)，输入时间或点“前一沿”“后一沿”。GitHub 的 HTML 文件页显示源代码。
-
-**33 个独立实验工程 · 35 组波形 · 33 套板级配置**
-
-准备验收时，打开[验收要点速查](02-labs/review.md)。每组波形选了两个观察时刻，连到对应工程和课件页。先自己说出信号为何变化，再用工程副本试一次。
+</details>
 
 ### 八次课动手路线
 

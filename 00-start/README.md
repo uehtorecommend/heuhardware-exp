@@ -1,16 +1,28 @@
-# 从本地安装包到第一条波形
+# 从下载到看到第一条波形
 
-[总目录](../README.md) · [第一次课](../02-labs/01-mux/) · [Quartus 波形操作图解](../01-courseware/support/02-Quartus波形图仿真.pdf) · [常见报错](../01-courseware/support/03-实验问题与解决方法.pdf)
+**[下载实验资料 ZIP](https://github.com/uehtorecommend/heuhardware-exp/archive/refs/heads/main.zip) → 全部解压到 `D:\HEU\hardware` 等无空格的短英文路径 → 双击 `index.html`。**
 
-这里以 Windows、Quartus Prime Lite 17.1 和同版本的 ModelSim-Altera 为例。课程的仿真器是 **ModelSim**，与《电路与电子》中的 Multisim 用途不同。只想读波形时，可以在下载仓库后打开 [离线波形查看器](../05-tools/waves.html)，无需安装软件。
+**只想看结果**　首页选 `1.1 二选一选择器` → 点 `535 ns` → 在图最右列找 y，`y = 0`。点 `15 ns` 再看一次。无需安装 Quartus。
 
-## 1　找到安装文件
+![从选择实验到定位 535 ns，最右列显示标尺对应的各路数值](../05-tools/time-guide.png)
 
-先把整个仓库放在简短的英文路径下，例如 `D:\HEU\hardware`。旧版 Quartus 在部分带中文、空格或过长的目录中生成仿真脚本时会报路径错误。
+## 1　找软件，选一种方式就够
 
-在资源管理器中双击 [find-quartus.cmd](find-quartus.cmd)。它只会定位安装包并在资源管理器中选中，不会安装软件、执行压缩包里的脚本或访问网络。GitHub 页面上的文件链接用于查看脚本，需要下载后在本地运行。
+| 手头有什么 | 怎么做 |
+|---|---|
+| 已装好 Quartus 和 ModelSim | 直接跳到第 3 步，打开 `.qpf`。 |
+| 有课程发的安装包 | 在解压后的资料目录打开 `00-start`，双击 `find-quartus.cmd`。它会在文件管理器里选中安装包。 |
+| 还没拿到安装包 | 打开 [Altera 官网的 Quartus Prime Lite 17.1 Windows 版](https://www.altera.com/downloads/fpga-development-tools/quartus-prime-lite-edition-design-software-version-17-1-windows) → 找 `Multiple Download` → 在 `Quartus-lite-17.1.0.590-windows.tar` 这一行点 `Download`，约 5.8 GB。 |
 
-- 默认查找 `Quartus-lite-17.1.0.590-windows.zip`。先检查本目录的 `local` 子目录和仓库附近，再查用户的下载目录、桌面、常见下载目录及几个盘符根目录。
+下载后，把安装包单独解压到无空格的短英文路径，找到 `setup.bat` 和旁边的 `components` 文件夹。官网 17.1 是旧版本，按课程要求选用。若学校指定了别的版本，以当次通知为准。
+
+<details>
+<summary>没找到安装包，或只想下载单独组件</summary>
+
+在浏览器按 `Ctrl + J` 打开下载记录，找到带 `Quartus-lite` 的文件，点文件夹图标。如果文件名没有改动，定位脚本也能识别 `Quartus-lite-17.1.0.590-windows.zip` 和同名的 `.tar`。它只查找本机文件。
+
+官网分项下载时，在同一个目录放好 `QuartusLiteSetup-17.1.0.590-windows.exe`、`ModelSimSetup-17.1.0.590-windows.exe` 和 `cyclone-17.1.0.590.qdz`，运行 QuartusLiteSetup。分项下载的文件不需要 `setup.bat`。
+
 - 也可以把从课程渠道拿到的安装包放在 `00-start\local\`。若完整解压到该目录，保留 `setup.bat` 和 `components` 的相对位置。
 - 文件另有名字或放在其他位置时，在 PowerShell 中指定路径。`--check` 只输出位置，不打开窗口。
 
@@ -20,26 +32,43 @@ $env:QUARTUS_PACKAGE = 'D:\Packages\Quartus-lite-17.1.0.590-windows.zip'
 Get-FileHash -Algorithm SHA256 -LiteralPath $env:QUARTUS_PACKAGE
 ```
 
-本资料配套的本地副本大小为 3,863,430,306 字节，SHA-256 为 `2BC5C669B77B5B3AAC3055CEF0AD2E11C66191DBF2A732ED39028FA0D9AA69ED`。这个值用于对比是否为同一份副本。其他版本需按自己的来源核验。仓库不分发安装程序、安装压缩包或驱动。
+课程软件安装包 ZIP 的大小为 3,863,430,306 字节，SHA-256 为 `2BC5C669B77B5B3AAC3055CEF0AD2E11C66191DBF2A732ED39028FA0D9AA69ED`。官网 TAR 内容不同，请按官网提供的信息核验。仓库不分发安装程序、安装压缩包或驱动。
+
+</details>
 
 ## 2　装好三个组件
 
 1. 把可信的课程安装包完整解压到空间充足的英文目录。先检查目录结构。`setup.bat` 与 `components` 同级，后者含 `QuartusLiteSetup-17.1.0.590-windows.exe`、`ModelSimSetup-17.1.0.590-windows.exe`、`cyclone-17.1.0.590.qdz` 和帮助组件。不要单独挪走 EXE 再安装。
-2. 运行解压目录中的 `setup.bat`，按安装向导选择 Quartus Prime Lite、ModelSim-Altera Starter Edition 和 Cyclone IV 器件支持。安装到尽量短的英文目录。若仿真器没有随主程序安装，再从同一目录运行 ModelSim 安装程序。
+2. 运行解压目录中的 `setup.bat`，按安装向导选择 Quartus Prime Lite、ModelSim-Altera Starter Edition 和 Cyclone IV 器件支持。安装到尽量短的英文目录。若仿真器没有随主程序安装，再从 `components` 文件夹运行 ModelSim 安装程序。
 3. 启动 Quartus。打开 `Tools → Options → EDA Tool Options`，把 ModelSim-Altera 路径指到实际包含 `vsim.exe` 的目录。常见结尾是 `modelsim_ase\win32aloem`。选择目录即可。
 4. 在 `Assignments → Device` 中确认能选 `Cyclone IV E` 和 `EP4CE55F23C8`。如果系列缺失，回到安装程序补装器件支持。只做仿真可以先不接实验台。
 
-## 3　打开工程并观察 y
+## 3　打开工程，自己跑一次
+
+**打开 `.qpf` → 编译 → 打开 `.vwf` → 运行功能仿真。**
+
+[1.1 工程目录](../02-labs/01-mux/01-mux21/)　`02-labs → 01-mux → 01-mux21`
 
 1. 打开 `File → Open Project`，进入 [1.1 工程文件夹](../02-labs/01-mux/01-mux21/)，选择 `mux21a0102.qpf`。左侧 Hierarchy 的顶层应为 `mux21a0102`。
 2. 打开同名 VHDL 文件，读 `if s = '0'` 这一段。先预测 s 的值如何决定 y，再选 `Processing → Start Compilation`。等编译结束，先消除所有 Error。
 3. 用 `File → Open` 打开同目录的 `waveform.vwf`。在波形编辑器里选 `Simulation → Run Functional Simulation`。使用功能仿真观察逻辑关系。
-4. 结果窗口放大到 480–540 ns。a 与 b 相同时，无法判断选中了哪一路。移到 **535 ns**，这时 s=1、a=1、b=0，y 应为 0。再移到 **15 ns**，a 和 b 仍为 1 和 0，但 s=0，y 应为 1。
-5. 再做一次自己的测试。另存一份 VWF，把 s 的切换点改到 400 ns，预测 415 ns 时的 y，重跑后用时间标尺核对。
+4. 结果窗口出现后，用下面的方法找到 15 ns 和 535 ns。
+
+## 4　怎么定位具体时间
+
+| 正在用什么 | 选时间 | 在哪里读数 |
+|---|---|---|
+| [离线首页](../index.html) | 选实验 → 点推荐时间。要查别的时间，在输入框填数字，点“定位”。 | 波形图的橙色虚线表示当前时刻，看图**最右一列**。 |
+| [波形实验台](../05-tools/waves.html#1_1~535) | 在图上方的时间框输入 `535`，按回车或点“定位”。小数也可以，例如实验 3.10 的 `31625.5`。 | 左侧找信号名，沿同一行读右边的数。点“前一沿”“后一沿”比较变化前后。 |
+| Quartus 仿真结果 | 选工具栏的箭头，拖动时间轴上的标线，看 `Master Time Bar`，直到显示 `535 ns`。拖不准就先放大附近区域。 | 看左侧的 `Value at` 列。对照[标线操作第 18 页](../01-courseware/01-二选一选择器.pdf#page=18)和[时间条图解第 19 页](../01-courseware/support/02-Quartus波形图仿真.pdf#page=19)。 |
+
+`Set End Time` 设置的是仿真总时长。想看某一刻，移动标线即可。`1 µs = 1000 ns`，输入框按纳秒读数。
+
+**1.1 自检**　两次采样都是 a=1、b=0。[15 ns](../05-tools/waves.html#1_1~15) 时 s=0、y=1，[535 ns](../05-tools/waves.html#1_1~535) 时 s=1、y=0。自己另存一份 VWF，把 s 的切换点改到 400 ns，先预测 415 ns 的输出再验证。
 
 ![二选一选择器的结果波形](../02-labs/01-mux/01-mux21/wave.svg)
 
-## 4　从空白工程复现
+## 进阶　从空白工程复现
 
 | 步骤 | 操作 | 自检 |
 |---|---|---|

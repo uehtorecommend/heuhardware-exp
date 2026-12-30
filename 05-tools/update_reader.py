@@ -9,6 +9,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / "index.html"
 START = '<script id="pages" type="application/json">'
+TIMING = '<script id="timing" type="application/json">'
 END = '</script>'
 
 
@@ -84,17 +85,41 @@ def page_data():
     return result
 
 
+def time_choices():
+    """Use exactly the same experiment keys, times and limits as waves.html."""
+    html = (ROOT / "05-tools" / "waves.html").read_text(encoding="utf-8")
+    def data(name):
+        start = '<script id="' + name + '" type="application/json">'
+        if html.count(start) != 1:
+            raise ValueError("Missing waveform section " + name)
+        return json.loads(html.split(start)[1].split(END, 1)[0])
+    tips = data("tips")
+    result = {}
+    for case in data("data"):
+        key = case["key"]
+        times = [point[0] for point in tips[key]["steps"]]
+        if len(times) != 2 or not all(0 <= round(t * 1000) <= case["endPS"] for t in times):
+            raise ValueError("Unexpected time choices for " + key)
+        label = case["title"] if case["slug"] == "waveform" else case["label"]
+        result[key] = dict(code=case["code"], name=label, times=times, endPS=case["endPS"])
+    return result
+
+
+def embed(html, marker, values):
+    if html.count(marker) != 1 or END not in html.split(marker)[1]:
+        raise ValueError("Missing or duplicate data container")
+    data = json.dumps(values, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    before, rest = html.split(marker)
+    return before + marker + data + END + rest.split(END, 1)[1]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="report stale pages without writing")
     args = parser.parse_args()
     old = INDEX.read_text(encoding="utf-8")
-    if old.count(START) != 1 or END not in old.split(START)[1]:
-        raise ValueError("Missing or duplicate pages container")
     pages = page_data()
-    data = json.dumps(pages, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-    before, rest = old.split(START)
-    new = before + START + data + END + rest.split(END, 1)[1]
+    new = embed(embed(old, START, pages), TIMING, time_choices())
     if new == old:
         print(f"OK  {len(pages)} documents match index.html")
     elif args.check:
