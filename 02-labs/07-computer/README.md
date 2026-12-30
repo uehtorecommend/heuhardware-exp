@@ -10,7 +10,7 @@
 
 ## 先装入这 12 个字节
 
-打开 [7.1 的整机工程](01-basic/)，顶层为 `computer0102`。把 [lesson7_user.asm](01-basic/lesson7_user.asm) 与下面的 RAM 表对照。这里 `01H` 和 `02H` 是匿名示例。地址、机器码、数据均用十六进制。
+打开 [7.1 的整机工程](01-basic/)，顶层为 `computer0102`。把 [lesson7_user.asm](01-basic/lesson7_user.asm) 与下面的 RAM 表对照。输入开关给出 `01H`，RAM 的 `0AH` 单元存放加数 `02H`。地址、机器码、数据均用十六进制。
 
 | RAM 地址 | 写入值 | 含义 |
 |---|---|---|
