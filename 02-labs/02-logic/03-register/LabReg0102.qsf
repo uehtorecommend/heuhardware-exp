@@ -1,0 +1,54 @@
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE55F23C8
+set_global_assignment -name TOP_LEVEL_ENTITY LabReg0102
+set_global_assignment -name LAST_QUARTUS_VERSION "17.1.0 Lite Edition"
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION "17.1.0 Lite Edition"
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 2
+set_global_assignment -name VERILOG_INPUT_VERSION VERILOG_2001
+set_global_assignment -name VERILOG_MACRO ALTERA_RESERVED_QIS
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
+set_global_assignment -name EDA_SIMULATION_TOOL "ModelSim-Altera (Verilog)"
+set_global_assignment -name EDA_TIME_SCALE "1 ps" -section_id eda_simulation
+set_global_assignment -name EDA_OUTPUT_DATA_FORMAT "VERILOG HDL" -section_id eda_simulation
+set_global_assignment -name EDA_GENERATE_FUNCTIONAL_NETLIST ON -section_id eda_simulation
+set_global_assignment -name VECTOR_WAVEFORM_FILE waveform.vwf
+set_global_assignment -name BDF_FILE "LabReg0102.bdf"
+set_global_assignment -name BDF_FILE "Reg80102.bdf"
+set_location_assignment PIN_AB6 -to "CLK"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "CLK"
+set_location_assignment PIN_U2 -to "D[0]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "D[0]"
+set_location_assignment PIN_W2 -to "D[1]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "D[1]"
+set_location_assignment PIN_AA3 -to "D[2]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "D[2]"
+set_location_assignment PIN_AB5 -to "D[3]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "D[3]"
+set_location_assignment PIN_W6 -to "D[4]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "D[4]"
+set_location_assignment PIN_W8 -to "D[5]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "D[5]"
+set_location_assignment PIN_P1 -to "D[6]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "D[6]"
+set_location_assignment PIN_N2 -to "D[7]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "D[7]"
+set_location_assignment PIN_U1 -to "Q[0]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "Q[0]"
+set_location_assignment PIN_R2 -to "Q[1]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "Q[1]"
+set_location_assignment PIN_W1 -to "Q[2]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "Q[2]"
+set_location_assignment PIN_V2 -to "Q[3]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "Q[3]"
+set_location_assignment PIN_AA1 -to "Q[4]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "Q[4]"
+set_location_assignment PIN_Y2 -to "Q[5]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "Q[5]"
+set_location_assignment PIN_AA5 -to "Q[6]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "Q[6]"
+set_location_assignment PIN_AA4 -to "Q[7]"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to "Q[7]"
+
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_NO_OUTPUT_GND "AS INPUT TRI-STATED"
+set_global_assignment -name SDC_FILE "LabReg0102.sdc"

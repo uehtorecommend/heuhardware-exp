@@ -1,0 +1,49 @@
+$timescale 1ps $end
+$scope module mux8_80102 $end
+$var wire 8 ! d0 [7:0] $end
+$var wire 8 # d1 [7:0] $end
+$var wire 8 $ d2 [7:0] $end
+$var wire 8 % d3 [7:0] $end
+$var wire 8 & d4 [7:0] $end
+$var wire 8 ( d5 [7:0] $end
+$var wire 8 ) d6 [7:0] $end
+$var wire 8 * d7 [7:0] $end
+$var wire 3 + sel [2:0] $end
+$var wire 8 , y [7:0] $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b00010000 !
+b00010001 #
+b00010010 $
+b00010011 %
+b00010100 &
+b00010101 (
+b00010110 )
+b00010111 *
+b000 +
+b00010000 ,
+$end
+#200000
+b001 +
+b00010001 ,
+#400000
+b010 +
+b00010010 ,
+#600000
+b011 +
+b00010011 ,
+#800000
+b100 +
+b00010100 ,
+#1000000
+b101 +
+b00010101 ,
+#1200000
+b110 +
+b00010110 ,
+#1400000
+b111 +
+b00010111 ,
+#1600000

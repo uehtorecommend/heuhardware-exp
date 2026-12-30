@@ -1,0 +1,21 @@
+$timescale 1ps $end
+$scope module decoder24_v0102 $end
+$var wire 2 ! ba [1:0] $end
+$var wire 4 # f [3:0] $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b00 !
+b0001 #
+$end
+#200000
+b01 !
+b0010 #
+#400000
+b10 !
+b0100 #
+#600000
+b11 !
+b1000 #
+#800000
