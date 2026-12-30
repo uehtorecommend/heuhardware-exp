@@ -139,6 +139,25 @@ def run_case(project, code, stimulus, ic, vvp):
         return compare(code,refs,actual,end)
 
 
+def check_bus_paths(folder, ic, vvp):
+    """Check the additional 13 transfers from the lesson 4 function table."""
+    with tempfile.TemporaryDirectory(prefix="heu-bus-") as tmp:
+        cwd = Path(tmp)
+        for source in (folder/"bus_lab0102.v", folder/"tb"/"tb_bus_paths.sv"):
+            shutil.copyfile(source, cwd/source.name)
+        env = os.environ.copy()
+        if os.name == "nt":
+            env["PATH"] = str(Path(ic).parent) + os.pathsep + env.get("PATH", "")
+            env["TMP"] = env["TEMP"] = env["TMPDIR"] = "."
+        for args in ([ic, "-g2012", "-s", "tb_bus_paths", "-o", "paths.vvp",
+                      "bus_lab0102.v", "tb_bus_paths.sv"], [vvp, "paths.vvp"]):
+            result = subprocess.run(args, cwd=cwd, env=env, input=b"", capture_output=True, timeout=120)
+            log = (result.stdout + result.stderr).decode(errors="replace")
+            expect(result.returncode == 0, "4.2 bus paths\n" + log[-1200:])
+        expect("PASS: all 13 bus paths" in log, "4.2 incomplete transfer test")
+        print("PASS  4.2   13 bus paths")
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("case",nargs="*",help="e.g. 1.2 6.2 (use --list for supported projects)")
@@ -164,6 +183,8 @@ def main():
             print(f"PASS  {code:<4} {wave.stem:<14} {samples} output intervals")
             count+=1
             complete.add(code)
+        if code=="4.2":
+            check_bus_paths(p.parent, ic, vvp)
     expect(complete==selected,"incomplete project set")
     print(f"PASS  {len(complete)} portable Verilog projects, {count} traces")
 

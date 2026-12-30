@@ -44,6 +44,44 @@ IR 依次得到 00、10、20、30、40。首个 00 与复位值相同，要看 5
 
 </details>
 
+## 选做　按课件功能表验证 13 种总线传输
+
+[第 4 次课件](../../../01-courseware/04-总线传输.pdf#page=4)第 4 页给出了功能表，第 19 页把这项测试列为选做。这里用本目录的 [bus_lab0102.v](bus_lab0102.v) 和 [自检程序](tb/tb_bus_paths.sv) 逐行验证。先完成原来的 RAM 写入与读回。挑一条路径，自己推一遍选通信号，再对照自检结果。
+
+1. 在当前工程目录打开终端，确认能运行 `iverilog` 和 `vvp`。也可以从仓库根目录运行 `python 05-tools/rtl_check.py 4.2`，把两组波形和 13 条路径一起检查。
+2. 运行下面两条命令。第二条结束时应显示 `PASS: all 13 bus paths`。若失败，先看路径编号，再检查 `sel`、装入使能和 RAM 的读写顺序。
+3. 每拍只选一个总线来源、执行一个动作。`sel` 取 0、1、2、3 时，分别选 `key`、`r1`、`r2`、`ram_q`。表中的地址和数据用十六进制表示。
+
+```powershell
+iverilog -g2012 -s tb_bus_paths -o bus-paths.vvp bus_lab0102.v tb/tb_bus_paths.sv
+vvp bus-paths.vvp
+```
+
+<details>
+<summary>展开逐项对照表和测试前的准备</summary>
+
+| 编号 | 传输路径 | sel | 目标动作 | 预期结果 |
+|---:|---|---:|---|---|
+| 1 | KEY → R1 | 0 | `ld_r1` | R1 = 31 |
+| 2 | KEY → R2 | 0 | `ld_r2` | R2 = 6C |
+| 3 | KEY → RAM | 0 | `write_en` | RAM[80] = A5 |
+| 4 | RAM → R1 | 3 | `ld_r1` | R1 = A5 |
+| 5 | RAM → R2 | 3 | `ld_r2` | R2 = 3C |
+| 6 | R1 → RAM | 1 | `write_en` | RAM[81] = 96 |
+| 7 | R2 → RAM | 2 | `write_en` | RAM[82] = 5A |
+| 8 | R1 → R2 | 1 | `ld_r2` | R2 = 96 |
+| 9 | R2 → R1 | 2 | `ld_r1` | R1 = 67 |
+| 10 | R1 → LED | 1 | `ld_led` | LED = 67 |
+| 11 | R2 → LED | 2 | `ld_led` | LED = 89 |
+| 12 | RAM → LED | 3 | `ld_led` | LED = 5A |
+| 13 | KEY → LED | 0 | `ld_led` | LED = FE |
+
+表中只列实际传输的那一拍。读 RAM 时先用 `ld_ar` 装地址，再用 `read_en` 读到 `ram_q`，最后选 `sel=3` 锁存到目标。写 RAM 也要先装地址。程序在第 5 项前把 3C 写到 83 地址，在第 6、7、9、10 项前依次准备 R1=96、R2=5A、R2=67、R2=89，避免两条来源数值相同而看不出选错。
+
+自检程序用下降沿设置控制、上升沿后 1 ns 读数。每次写入后从端口读回，并在全部写完后复查四个地址。整个过程要求 IR 保持 00。需要验证取指时，再运行本目录的 `fetch-ir.vwf`。
+
+</details>
+
 ## 上板前
 
 请到 [bus_lab_board0102 对应的板级工程](../../../03-board/04-bus/) 选择 Revision `bus_lab_board0102`，再核对[引脚表](../../../03-board/04-bus/pins.csv)。先读本目录的仿真波形，下载时使用板级工程重新编译得到的 SOF。

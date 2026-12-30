@@ -41,11 +41,14 @@ python 05-tools/assemble.py 02-labs/08-programming/04-extended/shifts.asm --inpu
 
 ```powershell
 python 05-tools/rtl_check.py --list
+python 05-tools/rtl_check.py 4.2
 python 05-tools/rtl_check.py 3.9 3.10 6.2 8.4
 python 05-tools/rtl_check.py
 ```
 
 [rtl_check.py](rtl_check.py) 从 VWF 读取激励，在临时目录生成测试平台，编译当前 Verilog 源码，再逐段对照结果。完整测试覆盖 18 个工程、19 组输入。比较时允许存储器模型在有效沿后 1 ps 才更新，并单独处理未初始化寄存器和 RAM 首次写入前的未知值。2.5 在此环境走行为模型，Quartus 综合时使用 LPM_COUNTER。
+
+选择 4.2 或运行全部测试时，还会按第 4 次课的功能表执行 [13 种总线传输](../02-labs/04-bus/02-bus-ir/tb/tb_bus_paths.sv)。看到 `PASS  4.2   13 bus paths` 表示这组额外检查通过。它使用独立的 SystemVerilog 测试平台。
 
 ## 生成板级文件
 
