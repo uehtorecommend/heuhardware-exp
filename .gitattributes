@@ -1,0 +1,18 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.pdf binary
+*.docx binary
+*.png binary
+*.xlsx binary
+*.vcd text eol=lf
+*.vwf text eol=crlf
+*.qpf text eol=crlf
+*.qsf text eol=crlf
+*.bdf text eol=crlf
+*.bsf text eol=crlf
+*.sdc text eol=crlf
+*.hex text eol=crlf
+*.mif text eol=crlf
+*.mem text eol=crlf
+*.stp text eol=crlf
