@@ -2,12 +2,11 @@
 
 [第 5 次](../05-timing-address/) · [全部实验](../README.md) · [本次课件](../../01-courseware/06-微程序控制器.pdf) · [第 7 次](../07-computer/)
 
-这一课先确认数制。微程序流程图中的地址用八进制，机器指令、数据和 24 位控制字用十六进制。先看一条 ADD，再看完整的控制台与指令序列。
+| 必做实验 | PPT 要求 | 课件 | 工程与上板 |
+|---|---|---|---|
+| [6.1 微程序控制器](01-controller/) | 核对写、读、执行三种入口及五条指令的微地址序列，说明每一步的控制信号。 | [PPT 第 17 页](../../01-courseware/06-微程序控制器.pdf#page=17) | [QPF](01-controller/uController0102.qpf) · [上板](../../03-board/06-controller/) |
 
-| 工程、波形与问答 | 类型 | 顶层 | 实现 | 上板说明 |
-|---|---|---|---|---|
-| [6.1　微程序控制器](01-controller/) | 必做 | [uController0102](01-controller/uController0102.qpf) | BDF | [uController_board0102](../../03-board/06-controller/) |
-| [6.2　微地址分支与控制字](02-controller-rtl/) | 选做 | [micro_controller0102](02-controller-rtl/micro_controller0102.qpf) | Verilog | [micro_controller_board0102](../../03-board/06-controller/) |
+这一课先确认数制。微程序流程图中的地址用八进制，机器指令、数据和 24 位控制字用十六进制。先看一条 ADD，再看完整的控制台与指令序列。
 
 ## 先连控制器，再跑三种模式
 
@@ -21,12 +20,14 @@
 |---|---|---|
 | 写入控制台 | SWB/SWA=01 | 00 → 21 → 24 → 30，之后回 21 |
 | 读出控制台 | SWB/SWA=00 | 00 → 20 → 22 → 27，之后回 20 |
-| 进入执行 | SWB/SWA=11 | 00 → 23 → 01 |
+| 进入执行 | SWB/SWA=11 | 00 → 20 → 23，随后进 01 |
 | IN | 00H | 01 → 02 → 10 |
 | ADD | 10H | 01 → 02 → 11 → 03 → 04 → 05 → 06 |
 | STA | 20H | 01 → 02 → 12 → 07 → 15 |
 | OUT | 30H | 01 → 02 → 13 → 16 → 17 → 25 |
 | JMP | 40H | 01 → 02 → 14 → 26 |
+
+进入执行阶段时，示例在 1270 ns 出现 20、1310 ns 变为 23、1350 ns 回到 01。对照 PPT 第 17 页时，把分支形成过程和最终锁存的微地址分开看。
 
 ## 展开一条 ADD
 
@@ -47,6 +48,15 @@
 [6.2](02-controller-rtl/) 把正在执行的地址单独输出为 `exec_uaddr`。110、1870、3470 ns 分别是写、读、执行的入口采样点。若在波形里只改了 swa 和 swb，却一直看到 21、24、30 循环，检查中间的 rst 脉冲。
 
 **查表路径**。先看[控制台与指令第 12、16–22 页](../../01-courseware/support/04-指令系统与控制台命令.pdf)，再看[微指令格式第 7、15 页](../../01-courseware/support/05-微指令格式与微程序存储.pdf)。[上板时](../../03-board/06-controller/)数码管显示十六进制，课件中的 21₈ 在板上会显示为 11H。
+
+<details>
+<summary>展开本次选做和对照工程 · 1 个工程</summary>
+
+| 工程、波形与问答 | 类型 | 顶层 | 实现 | 上板说明 |
+|---|---|---|---|---|
+| [6.2　微地址分支与控制字](02-controller-rtl/) | 选做 | [micro_controller0102](02-controller-rtl/micro_controller0102.qpf) | Verilog | [micro_controller_board0102](../../03-board/06-controller/) |
+
+</details>
 
 ---
 

@@ -1,5 +1,11 @@
 # 8.1　基本模型机 · 复杂程序
 
+**PPT 要求**　用 IN、ADD、STA、OUT、JMP 五种基本指令自行编写复杂测试程序并仿真。
+
+[PPT 第 39 页](../../../01-courseware/07-08-基本模型机与扩展.pdf#page=39) · [PPT 第 3 页](../../../01-courseware/07-08-基本模型机与扩展.pdf#page=3) · [PPT 第 27 页](../../../01-courseware/07-08-基本模型机与扩展.pdf#page=27)
+
+**对照提示**　仓库的三次 OUT 是示例。移位扩展、Verilog 模型机和硬件测试在第 39 页列为选做。
+
 [第 8 次完整教程](../README.md) · [同次课件](../../../01-courseware/07-08-基本模型机与扩展.pdf) · [安装与仿真](../../../00-start/) · [上板说明](../../../03-board/07-08-computer/)
 
 **必做 · BDF**　顶层 `computer0102`，器件 `EP4CE55F23C8`。
@@ -37,6 +43,6 @@
 
 </details>
 
-## 上板前
+## 选做上板前
 
 请到 [computer_schematic_board0102 对应的板级工程](../../../03-board/07-08-computer/) 选择 Revision `computer_schematic_board0102`，再核对[引脚表](../../../03-board/07-08-computer/pins.csv)。先读本目录的仿真波形，下载时使用板级工程重新编译得到的 SOF。

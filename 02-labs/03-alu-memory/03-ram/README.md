@@ -1,5 +1,11 @@
 # 3.3　256 × 8 位 RAM
 
+**PPT 要求**　依次写入一段程序，再依次读回核对。也可写入多组数据，再指定地址读出。
+
+[PPT 第 59 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=59) · [PPT 第 53 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=53) · [PPT 第 60 页（选做）](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=60)
+
+**对照提示**　先做 waveform.vwf。第 60 页的取指与数据访问是选做。
+
 [第 3 次完整教程](../README.md) · [同次课件](../../../01-courseware/03-ALU-ROM-RAM.pdf) · [安装与仿真](../../../00-start/) · [上板说明](../../../03-board/03-ram/)
 
 **必做 · BDF**　顶层 `RAM0102`，器件 `EP4CE55F23C8`。
@@ -9,7 +15,7 @@
 3. 执行 `Processing → Start Compilation`。完成后打开 [waveform.vwf](waveform.vwf)，选 `Simulation → Run Functional Simulation`。
 4. 开始时 we=1，每个地址保持两个时钟周期。2000 ns 撤销写使能，2200 ns 开始从 00 读回。
 
-第二份波形单独模拟读地址序列。普通数据 34H 来自课件的 RAM 示例。第 7 次整机程序另有自己的加数。
+第二份波形是选做，单独模拟读地址序列。普通数据 34H 来自课件的 RAM 示例。第 7 次整机程序另有自己的加数。
 
 ## 先写程序，再按地址读回
 
@@ -35,6 +41,9 @@
 
 </details>
 
+<details>
+<summary>选做 · 依照第 60 页模拟取指和数据访问</summary>
+
 ## 顺序取指中插入一次数据访问
 
 1. 打开 program-read.vwf。前 12 次写入准备 00 至 0B 的内容，后半段只改变地址。
@@ -59,6 +68,8 @@
 <summary>验收自测　为什么 02 地址内存放的 0A 与 0A 地址内存放的 34 含义不同？</summary>
 
 地址 02 存的是 ADD 的地址字节 0A，地址 0A 存的 34 才是参加运算的数据。取指、取地址、取数据需要区分。
+
+</details>
 
 </details>
 

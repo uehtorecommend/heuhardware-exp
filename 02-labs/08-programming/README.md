@@ -2,15 +2,11 @@
 
 [第 7 次](../07-computer/) · [全部实验](../README.md) · [本次课件](../../01-courseware/07-08-基本模型机与扩展.pdf)
 
-先用五条基本指令让模型机计算三个表达式，再在移位版上核对进位如何跨指令保存。两次课的框图顶层同名，打开工程前先看目录。
+| 必做实验 | PPT 要求 | 课件 | 工程与上板 |
+|---|---|---|---|
+| [8.1 基本模型机 · 复杂程序](01-complex/) | 用 IN、ADD、STA、OUT、JMP 五种基本指令自行编写复杂测试程序并仿真。 | [PPT 第 39 页](../../01-courseware/07-08-基本模型机与扩展.pdf#page=39) | [QPF](01-complex/computer0102.qpf) · [上板](../../03-board/07-08-computer/) |
 
-| 工程、波形与问答 | 类型 | 顶层 | 实现 | 上板说明 |
-|---|---|---|---|---|
-| [8.1　基本模型机 · 复杂程序](01-complex/) | 必做 | [computer0102](01-complex/computer0102.qpf) | BDF | [computer_schematic_board0102](../../03-board/07-08-computer/) |
-| [8.2　基本模型机 · Verilog 核心](02-core/) | 选做 | [computer_core0102](02-core/computer_core0102.qpf) | Verilog | [computer_base_board0102](../../03-board/07-08-computer/) |
-| [8.3　双向移位寄存器](03-shift/) | 选做 | [shift80102](03-shift/shift80102.qpf) | Verilog | [shift80102](../../03-board/07-08-computer/) |
-| [8.4　支持九条指令的模型机](04-extended/) | 选做 | [computer_shift0102](04-extended/computer_shift0102.qpf) | Verilog | [computer_shift_board0102](../../03-board/07-08-computer/) |
-| [8.5　PS/2 键盘电子琴](05-ps2/) | 选做 | [ps2_piano0102](05-ps2/ps2_piano0102.qpf) | Verilog | [ps2_board0102](../../03-board/08-ps2/) |
+先用五条基本指令独立写程序。下方的三次输出只是一种测试方案。
 
 ## 程序 A　用五条指令算三个数
 
@@ -40,6 +36,16 @@
 python 05-tools/assemble.py 02-labs/08-programming/01-complex/complex.asm --input 0xFF
 ```
 
+<details>
+<summary>展开本次选做和对照工程 · 4 个工程</summary>
+
+| 工程、波形与问答 | 类型 | 顶层 | 实现 | 上板说明 |
+|---|---|---|---|---|
+| [8.2　基本模型机 · Verilog 核心](02-core/) | 选做 | [computer_core0102](02-core/computer_core0102.qpf) | Verilog | [computer_base_board0102](../../03-board/07-08-computer/) |
+| [8.3　双向移位寄存器](03-shift/) | 选做 | [shift80102](03-shift/shift80102.qpf) | Verilog | [shift80102](../../03-board/07-08-computer/) |
+| [8.4　支持九条指令的模型机](04-extended/) | 选做 | [computer_shift0102](04-extended/computer_shift0102.qpf) | Verilog | [computer_shift_board0102](../../03-board/07-08-computer/) |
+| [8.5　PS/2 键盘电子琴](05-ps2/) | 选做 | [ps2_piano0102](05-ps2/ps2_piano0102.qpf) | Verilog | [ps2_board0102](../../03-board/08-ps2/) |
+
 ## 程序 B　把进位带入下一条指令
 
 1. 先跑 [8.3 移位单元](03-shift/)。在上升沿令 s=11 装载 81H。m=0 时做循环移位，m=1 时由 c0 补位，移出位记在 cn。先分别测试左移 01 和右移 10。
@@ -64,6 +70,8 @@ python 05-tools/assemble.py 02-labs/08-programming/01-complex/complex.asm --inpu
 - [8.2 基本机 Verilog 版](02-core/)与第 7 次的循环相加程序对应，按 out_valid 比较输出序列，注意时间轴不同。
 - 用[SignalTap 的上板步骤](../../03-board/)选择基本机或移位机的 debug 配置。连接真实实验台后，先让采集等待触发，再启动程序。没有硬件时用 VCD 练习找信号。
 - [8.5 PS/2 键盘电子琴](05-ps2/)独立运行。从 16H 按下，到 F0、16H 松开，依次观察 scan_code、note、speaker。仿真采用缩短的时钟周期。[实物版的引脚](../../03-board/08-ps2/)与手册里用单线外接扬声器的示例不同。
+
+</details>
 
 ---
 

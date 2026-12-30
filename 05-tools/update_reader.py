@@ -101,7 +101,13 @@ def time_choices():
         if len(times) != 2 or not all(0 <= round(t * 1000) <= case["endPS"] for t in times):
             raise ValueError("Unexpected time choices for " + key)
         label = case["title"] if case["slug"] == "waveform" else case["label"]
-        result[key] = dict(code=case["code"], name=label, times=times, endPS=case["endPS"])
+        task = tips[key].get("task")
+        if (case["kind"] == "必做") != bool(task):
+            raise ValueError("Missing or unexpected PPT requirement for " + key)
+        if task and (not task["pages"] or not (ROOT / task["pdf"]).is_file()):
+            raise ValueError("Missing courseware for " + key)
+        result[key] = dict(code=case["code"], name=label, times=times, endPS=case["endPS"],
+                           kind=case["kind"], task=task)
     return result
 
 

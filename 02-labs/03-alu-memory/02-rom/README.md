@@ -1,5 +1,11 @@
 # 3.2　64 × 24 位 ROM
 
+**PPT 要求**　用 lpm_rom 和微代码 HEX 初始化 ROM，依次读出所有单元，逐字核对。
+
+[PPT 第 29 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=29) · [PPT 第 42 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=42) · [PPT 第 28 页](../../../01-courseware/03-ALU-ROM-RAM.pdf#page=28)
+
+**对照提示**　课件初始化表用八进制地址，波形里默认用十六进制。
+
 [第 3 次完整教程](../README.md) · [同次课件](../../../01-courseware/03-ALU-ROM-RAM.pdf) · [安装与仿真](../../../00-start/) · [上板说明](../../../03-board/03-rom/)
 
 **必做 · BDF**　顶层 `ROM0102`，器件 `EP4CE55F23C8`。

@@ -2,6 +2,8 @@
 
 **[下载实验资料 ZIP](https://github.com/uehtorecommend/heuhardware-exp/archive/refs/heads/main.zip) → 全部解压到 `D:\HEU\hardware` 等无空格的短英文路径 → 双击 `index.html`。**
 
+**先看必做要求**　[13 项必做清单](../02-labs/review.md)列出了 PPT 页码和验证重点。
+
 **只想看结果**　首页选 `1.1 二选一选择器` → 点 `535 ns` → 在图最右列找 y，`y = 0`。点 `15 ns` 再看一次。无需安装 Quartus。
 
 ![从选择实验到定位 535 ns，最右列显示标尺对应的各路数值](../05-tools/time-guide.png)

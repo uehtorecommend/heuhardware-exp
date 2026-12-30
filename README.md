@@ -28,19 +28,39 @@
 
 ## 从这里开始
 
+**先做 [13 项必做实验](02-labs/review.md)**。点实验名看操作，点页码查课件。GitHub 预览若停在首页，可在下载后的 PDF 中输入所标页码。
+
 **[下载实验资料 ZIP](https://github.com/uehtorecommend/heuhardware-exp/archive/refs/heads/main.zip) → 全部解压 → 双击 `index.html`**　已下载的同学直接打开首页。资料包与安装包分开。
 
 | 我想做什么 | 最短路线 |
 |---|---|
-| **看波形时间** | 首页选实验 → 点时间 → 看橙色虚线和图右侧的读数。试试 `1.1` 的 `15 ns` 和 `535 ns`。**不用装软件**。 |
+| **看波形时间** | 首页选必做实验 → 看 PPT 要求 → 点时间 → 看橙色虚线和图右侧的读数。试试 `1.1` 的 `15 ns` 和 `535 ns`。**不用装软件**。 |
 | **下载软件** | 已有课程包，双击 `00-start\find-quartus.cmd` 定位。没有包，打开[官方 17.1 下载页](https://www.altera.com/downloads/fpga-development-tools/quartus-prime-lite-edition-design-software-version-17-1-windows) → `Multiple Download` → 下载 `.tar` 整包。 |
 | **自己跑一次** | 安装包解压 → `setup.bat` → 装好 Quartus、ModelSim 和 Cyclone IV → [打开 1.1 工程并仿真](00-start/)。 |
+
+### 必做实验与 PPT 要求
+
+| 必做实验 | PPT 要求 | 课件原页 |
+|---|---|---|
+| [1.1 二选一选择器](02-labs/01-mux/01-mux21/) | 用 VHDL 设计二选一选择器，仿真两种选择状态，再上板验证。 | [PPT 第 3 页](01-courseware/01-二选一选择器.pdf#page=3) |
+| [2.1 2-4 译码器](02-labs/02-logic/01-decoder/) | 用门电路搭译码器，遍历 BA 的四种组合，逐项核对 F3～F0。 | [PPT 第 12 页](01-courseware/02-译码器计数器寄存器.pdf#page=12) |
+| [2.2 8 位计数器](02-labs/02-logic/02-counter/) | 用 lpm_counter 分别验证并行置数、计数和清零，结合波形说明功能。 | [PPT 第 30 页](01-courseware/02-译码器计数器寄存器.pdf#page=30) |
+| [2.3 8 位寄存器](02-labs/02-logic/03-register/) | 在连续几个时钟上升沿写入不同数据，观察并解释 Q 何时更新。 | [PPT 第 41 页](01-courseware/02-译码器计数器寄存器.pdf#page=41) |
+| [3.1 8 位 ALU](02-labs/03-alu-memory/01-alu/) | 用本组数据仿真 32 种功能的 48 种情况，任选 5 种手算对照，再上板演示。 | [PPT 第 10 页](01-courseware/03-ALU-ROM-RAM.pdf#page=10) |
+| [3.2 64 × 24 位 ROM](02-labs/03-alu-memory/02-rom/) | 用 lpm_rom 和微代码 HEX 初始化 ROM，依次读出所有单元，逐字核对。 | [PPT 第 29 页](01-courseware/03-ALU-ROM-RAM.pdf#page=29) |
+| [3.3 256 × 8 位 RAM](02-labs/03-alu-memory/03-ram/) | 依次写入一段程序，再依次读回核对。也可写入多组数据，再指定地址读出。 | [PPT 第 59 页](01-courseware/03-ALU-ROM-RAM.pdf#page=59) |
+| [4.1 总线传输](02-labs/04-bus/01-bus/) | 连续写入多笔数据，全部写完再依次读到 LED。读回期间保持写使能关闭。 | [PPT 第 19 页](01-courseware/04-总线传输.pdf#page=19) |
+| [5.1 时序发生器](02-labs/05-timing-address/01-timing/) | 分别仿真单步和连续运行，结合电路解释一轮节拍后为何停止或继续，再上板演示。 | [PPT 第 10 页](01-courseware/05-时序与PC-AR.pdf#page=10) |
+| [5.2 PC 与 AR](02-labs/05-timing-address/02-pc-ar/) | 模拟顺序取指、插入数据访问和跳转，核对 AR 的地址序列与 PC 的变化。 **示例比课件多一拍 09。** | [PPT 第 30 页](01-courseware/05-时序与PC-AR.pdf#page=30) |
+| [6.1 微程序控制器](02-labs/06-microcontroller/01-controller/) | 核对写、读、执行三种入口及五条指令的微地址序列，说明每一步的控制信号。 | [PPT 第 17 页](01-courseware/06-微程序控制器.pdf#page=17) |
+| [7.1 基本模型机 · 程序 1](02-labs/07-computer/01-basic/) | 写入并读回程序 1，再运行循环加法。ADD 的两个操作数分别取两位组员的学号末两位。 | [PPT 第 38 页](01-courseware/07-08-基本模型机与扩展.pdf#page=38) |
+| [8.1 基本模型机 · 复杂程序](02-labs/08-programming/01-complex/) | 用 IN、ADD、STA、OUT、JMP 五种基本指令自行编写复杂测试程序并仿真。 | [PPT 第 39 页](01-courseware/07-08-基本模型机与扩展.pdf#page=39) |
 
 ![1.1 波形定位示意图，选实验、点 535 ns、在 y 这一行读数](05-tools/time-guide.png)
 
 **找其他时刻**　在首页选好实验，输入数字再点“定位”。例如选 `7.1`，输入 `38670`，看 `led`。在 Quartus 里操作请看[时间标线图解第 18 页](01-courseware/01-二选一选择器.pdf#page=18)。
 
-[软件安装与排错](00-start/) · [课件与教材](01-courseware/) · [33 个实验工程](02-labs/) · [验收要点与时间表](02-labs/review.md) · [引脚与上板](03-board/) · [报告模板](04-report/report-template.docx) · [离线工具](05-tools/)
+[软件安装与排错](00-start/) · [课件与教材](01-courseware/) · [33 个实验工程](02-labs/) · [必做清单与时间表](02-labs/review.md) · [引脚与上板](03-board/) · [报告模板](04-report/report-template.docx) · [离线工具](05-tools/)
 
 <details>
 <summary>看图对照 1.1 的两个时刻</summary>
@@ -48,19 +68,6 @@
 ![二选一选择器在 15 ns 和 535 ns 的两条选通路径](05-tools/mux-compare.png)
 
 </details>
-
-### 八次课动手路线
-
-| 次课 | 教程与工程 | 先验证什么 | 课件 |
-|---|---|---|---|
-| 01 | [二选一和八选一](02-labs/01-mux/) | 保持 a、b 不同，切换 s 观察 y | [选择器与工具入门](01-courseware/01-二选一选择器.pdf) |
-| 02 | [译码器、计数器、寄存器](02-labs/02-logic/) | 独热输出、异步置数、上升沿采样 | [数字系统设计基础](01-courseware/02-译码器计数器寄存器.pdf) |
-| 03 | [ALU、ROM、RAM 与 UART](02-labs/03-alu-memory/) | 48 种运算情形、读写顺序、串口回显 | [部件实验](01-courseware/03-ALU-ROM-RAM.pdf) |
-| 04 | [总线传输与 IR](02-labs/04-bus/) | 先写完 03、02、01，再依次读回 | [总线传输](01-courseware/04-总线传输.pdf) |
-| 05 | [时序发生器、PC 与 AR](02-labs/05-timing-address/) | 访问数据地址 0A 后如何回到 03 | [节拍与地址](01-courseware/05-时序与PC-AR.pdf) |
-| 06 | [微程序控制器](02-labs/06-microcontroller/) | 读懂 ADD 的七个微周期 | [控制器](01-courseware/06-微程序控制器.pdf) |
-| 07 | [基本模型机和循环相加](02-labs/07-computer/) | 写入、读回、执行，跟踪 OUT 和 JMP | [第 7、8 次合讲](01-courseware/07-08-基本模型机与扩展.pdf) |
-| 08 | [复杂程序、移位扩展与 PS/2](02-labs/08-programming/) | 三次表达式输出与带进位移位 | [第 7、8 次合讲](01-courseware/07-08-基本模型机与扩展.pdf) |
 
 ### 验收时怎样讲一张波形图
 
