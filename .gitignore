@@ -44,7 +44,7 @@ tmp/
 *.rdb
 *.cdb
 *.hdb
-/01-courseware/parts/ps2/PIANO.cdf
+/3. 所有实验资料/Course_files/01-parts/ps2/PIANO.cdf
 
 # Generated simulation data. Keep hand-written RTL, test benches and scripts.
 **/simulation/qsim/*0102.do
@@ -103,17 +103,18 @@ desktop.ini
 *.flv
 *.mpg
 *.mpeg
-/00-start/local/
+/2. */local/
 
-# Course material and the blank report template
+# Course files, blank report and worked examples
 *.doc
 *.docx
 *.docm
 *.wps
-!/01-courseware/**/*.doc
-!/01-courseware/**/*.docx
-!/04-report/report-template.docx
-/04-report/*.pdf
+!/3. 所有实验资料/课堂PPT/**/*.doc
+!/3. 所有实验资料/课堂PPT/**/*.docx
+!/5. 实验报告模板及参考示例/report-template.docx
+!/5. 实验报告模板及参考示例/实验报告写作示例.docx
+/5. 实验报告模板及参考示例/**/*.pdf
 ~$*
 private/
 .env

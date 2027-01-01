@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="388" viewBox="0 0 1250 388" role="img" aria-labelledby="chart"><title id="chart">读回加数、输出和跳转时的指令与数据</title>
+<rect x="0.00" y="0" width="1250.00" height="388" fill="#FFFFFF"/>
+<rect x="0.00" y="0" width="1250.00" height="48" fill="#e7f1ee"/>
+<text x="14.00" y="32" text-anchor="start" font-family="Consolas, Courier New, monospace" font-size="23" font-weight="600" fill="#153e48">t / ns</text>
+<text x="14.00" y="79" text-anchor="start" font-family="Consolas, Courier New, monospace" font-size="20" font-weight="500" fill="#455f68">signal</text>
+<rect x="0.00" y="94" width="1250.00" height="56" fill="#f4f8f6"/>
+<text x="14.00" y="130" text-anchor="start" font-family="Consolas, Courier New, monospace" font-size="24" font-weight="600" fill="#153e48">I</text>
+<line x1="0.00" y1="94" x2="1250.00" y2="94" stroke="#dbe4e2" stroke-width="1" />
+<rect x="0.00" y="150" width="1250.00" height="56" fill="#ffffff"/>
+<text x="14.00" y="186" text-anchor="start" font-family="Consolas, Courier New, monospace" font-size="24" font-weight="600" fill="#153e48">PC</text>
+<line x1="0.00" y1="150" x2="1250.00" y2="150" stroke="#dbe4e2" stroke-width="1" />
+<rect x="0.00" y="206" width="1250.00" height="56" fill="#f4f8f6"/>
+<text x="14.00" y="242" text-anchor="start" font-family="Consolas, Courier New, monospace" font-size="24" font-weight="600" fill="#153e48">bus</text>
+<line x1="0.00" y1="206" x2="1250.00" y2="206" stroke="#dbe4e2" stroke-width="1" />
+<rect x="0.00" y="262" width="1250.00" height="56" fill="#ffffff"/>
+<text x="14.00" y="298" text-anchor="start" font-family="Consolas, Courier New, monospace" font-size="24" font-weight="600" fill="#153e48">LED_B</text>
+<line x1="0.00" y1="262" x2="1250.00" y2="262" stroke="#dbe4e2" stroke-width="1" />
+<rect x="0.00" y="318" width="1250.00" height="56" fill="#f4f8f6"/>
+<text x="14.00" y="354" text-anchor="start" font-family="Consolas, Courier New, monospace" font-size="24" font-weight="600" fill="#153e48">led</text>
+<line x1="0.00" y1="318" x2="1250.00" y2="318" stroke="#dbe4e2" stroke-width="1" />
+<text x="297.33" y="32" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="24" font-weight="700" fill="#a3511c">28270 ns</text>
+<line x1="130.00" y1="87" x2="130.00" y2="374" stroke="#dbe4e2" stroke-width="1.6" />
+<text x="130.00" y="79" text-anchor="start" font-family="Consolas, Courier New, monospace" font-size="20" font-weight="500" fill="#455f68">28110</text>
+<line x1="297.33" y1="87" x2="297.33" y2="374" stroke="#dbe4e2" stroke-width="1.6" />
+<text x="297.33" y="79" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="20" font-weight="500" fill="#455f68">28270</text>
+<line x1="464.67" y1="87" x2="464.67" y2="374" stroke="#dbe4e2" stroke-width="1.6" />
+<text x="464.67" y="79" text-anchor="end" font-family="Consolas, Courier New, monospace" font-size="20" font-weight="500" fill="#455f68">28430</text>
+<path d="M130.00 122 L130.00 104 L464.67 104 L464.67 122 L464.67 140 L130.00 140 Z" fill="#f3f7fc" stroke="#204c76" stroke-width="2.4"/>
+<text x="266.33" y="130" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="23" font-weight="600" fill="#204c76">00</text>
+<path d="M130.00 178 L130.00 160 L464.67 160 L464.67 178 L464.67 196 L130.00 196 Z" fill="#f3f7fc" stroke="#204c76" stroke-width="2.4"/>
+<text x="266.33" y="186" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="23" font-weight="600" fill="#204c76">0B</text>
+<path d="M130.00 234 L130.00 216 L464.67 216 L464.67 234 L464.67 252 L130.00 252 Z" fill="#f3f7fc" stroke="#204c76" stroke-width="2.4"/>
+<text x="266.33" y="242" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="23" font-weight="600" fill="#204c76">02</text>
+<line x1="130.00" y1="273" x2="234.58" y2="273" stroke="#007566" stroke-width="3.6" />
+<line x1="234.58" y1="305" x2="464.67" y2="305" stroke="#007566" stroke-width="3.6" />
+<line x1="234.58" y1="273" x2="234.58" y2="305" stroke="#007566" stroke-width="3.6" />
+<path d="M130.00 346 L130.00 328 L291.33 328 L297.33 346 L291.33 364 L130.00 364 Z" fill="#f3f7fc" stroke="#204c76" stroke-width="2.4"/>
+<text x="213.67" y="354" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="23" font-weight="600" fill="#204c76">00</text>
+<path d="M297.33 346 L303.33 328 L464.67 328 L464.67 346 L464.67 364 L303.33 364 Z" fill="#f3f7fc" stroke="#204c76" stroke-width="2.4"/>
+<text x="381.00" y="354" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="23" font-weight="600" fill="#204c76">02</text>
+<line x1="297.33" y1="91" x2="297.33" y2="374" stroke="#a3511c" stroke-width="2.8" stroke-dasharray="7 5"/>
+<path d="M290.33 84 h14 l-7 9 Z" fill="#a3511c"/>
+<text x="676.00" y="32" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="24" font-weight="700" fill="#a3511c">38670 ns</text>
+<line x1="508.67" y1="87" x2="508.67" y2="374" stroke="#dbe4e2" stroke-width="1.6" />
+<text x="508.67" y="79" text-anchor="start" font-family="Consolas, Courier New, monospace" font-size="20" font-weight="500" fill="#455f68">38510</text>
+<line x1="676.00" y1="87" x2="676.00" y2="374" stroke="#dbe4e2" stroke-width="1.6" />
+<text x="676.00" y="79" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="20" font-weight="500" fill="#455f68">38670</text>
+<line x1="843.33" y1="87" x2="843.33" y2="374" stroke="#dbe4e2" stroke-width="1.6" />
+<text x="843.33" y="79" text-anchor="end" font-family="Consolas, Courier New, monospace" font-size="20" font-weight="500" fill="#455f68">38830</text>
+<text x="486.67" y="79" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="21" font-weight="500" fill="#455f68">//</text>
+<path d="M508.67 122 L508.67 104 L843.33 104 L843.33 122 L843.33 140 L508.67 140 Z" fill="#f3f7fc" stroke="#204c76" stroke-width="2.4"/>
+<text x="645.00" y="130" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="23" font-weight="600" fill="#204c76">30</text>
+<path d="M508.67 178 L508.67 160 L843.33 160 L843.33 178 L843.33 196 L508.67 196 Z" fill="#f3f7fc" stroke="#204c76" stroke-width="2.4"/>
+<text x="645.00" y="186" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="23" font-weight="600" fill="#204c76">07</text>
+<path d="M508.67 234 L508.67 216 L843.33 216 L843.33 234 L843.33 252 L508.67 252 Z" fill="#f3f7fc" stroke="#204c76" stroke-width="2.4"/>
+<text x="645.00" y="242" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="23" font-weight="600" fill="#204c76">03</text>
+<line x1="508.67" y1="273" x2="613.25" y2="273" stroke="#007566" stroke-width="3.6" />
+<line x1="613.25" y1="305" x2="843.33" y2="305" stroke="#007566" stroke-width="3.6" />
+<line x1="613.25" y1="273" x2="613.25" y2="305" stroke="#007566" stroke-width="3.6" />
+<path d="M508.67 346 L508.67 328 L670.00 328 L676.00 346 L670.00 364 L508.67 364 Z" fill="#f3f7fc" stroke="#204c76" stroke-width="2.4"/>
+<text x="592.33" y="354" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="23" font-weight="600" fill="#204c76">00</text>
+<path d="M676.00 346 L682.00 328 L843.33 328 L843.33 346 L843.33 364 L682.00 364 Z" fill="#f3f7fc" stroke="#204c76" stroke-width="2.4"/>
+<text x="759.67" y="354" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="23" font-weight="600" fill="#204c76">03</text>
+<line x1="676.00" y1="91" x2="676.00" y2="374" stroke="#a3511c" stroke-width="2.8" stroke-dasharray="7 5"/>
+<path d="M669.00 84 h14 l-7 9 Z" fill="#a3511c"/>
+<text x="1054.67" y="32" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="24" font-weight="700" fill="#a3511c">40270 ns</text>
+<line x1="887.33" y1="87" x2="887.33" y2="374" stroke="#dbe4e2" stroke-width="1.6" />
+<text x="887.33" y="79" text-anchor="start" font-family="Consolas, Courier New, monospace" font-size="20" font-weight="500" fill="#455f68">40110</text>
+<line x1="1054.67" y1="87" x2="1054.67" y2="374" stroke="#dbe4e2" stroke-width="1.6" />
+<text x="1054.67" y="79" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="20" font-weight="500" fill="#455f68">40270</text>
+<line x1="1222.00" y1="87" x2="1222.00" y2="374" stroke="#dbe4e2" stroke-width="1.6" />
+<text x="1222.00" y="79" text-anchor="end" font-family="Consolas, Courier New, monospace" font-size="20" font-weight="500" fill="#455f68">40430</text>
+<text x="865.33" y="79" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="21" font-weight="500" fill="#455f68">//</text>
+<path d="M887.33 122 L887.33 104 L1222.00 104 L1222.00 122 L1222.00 140 L887.33 140 Z" fill="#f3f7fc" stroke="#204c76" stroke-width="2.4"/>
+<text x="1023.67" y="130" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="23" font-weight="600" fill="#204c76">40</text>
+<path d="M887.33 178 L887.33 160 L1048.67 160 L1054.67 178 L1048.67 196 L887.33 196 Z" fill="#f3f7fc" stroke="#204c76" stroke-width="2.4"/>
+<text x="971.00" y="186" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="23" font-weight="600" fill="#204c76">09</text>
+<path d="M1054.67 178 L1060.67 160 L1222.00 160 L1222.00 178 L1222.00 196 L1060.67 196 Z" fill="#f3f7fc" stroke="#204c76" stroke-width="2.4"/>
+<text x="1138.33" y="186" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="23" font-weight="600" fill="#204c76">01</text>
+<path d="M887.33 234 L887.33 216 L985.92 216 L991.92 234 L985.92 252 L887.33 252 Z" fill="#f3f7fc" stroke="#204c76" stroke-width="2.4"/>
+<text x="939.63" y="242" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="23" font-weight="600" fill="#204c76">08</text>
+<path d="M991.92 234 L997.92 216 L1006.83 216 L1012.83 234 L1006.83 252 L997.92 252 Z" fill="#f3f7fc" stroke="#204c76" stroke-width="2.4"/>
+<path d="M1012.83 234 L1018.83 216 L1222.00 216 L1222.00 234 L1222.00 252 L1018.83 252 Z" fill="#f3f7fc" stroke="#204c76" stroke-width="2.4"/>
+<text x="1117.42" y="242" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="23" font-weight="600" fill="#204c76">01</text>
+<line x1="887.33" y1="273" x2="1222.00" y2="273" stroke="#007566" stroke-width="3.6" />
+<path d="M887.33 346 L887.33 328 L1222.00 328 L1222.00 346 L1222.00 364 L887.33 364 Z" fill="#f3f7fc" stroke="#204c76" stroke-width="2.4"/>
+<text x="1023.67" y="354" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="23" font-weight="600" fill="#204c76">03</text>
+<line x1="1054.67" y1="91" x2="1054.67" y2="374" stroke="#a3511c" stroke-width="2.8" stroke-dasharray="7 5"/>
+<path d="M1047.67 84 h14 l-7 9 Z" fill="#a3511c"/>
+<line x1="0.00" y1="374" x2="1250.00" y2="374" stroke="#dbe4e2" stroke-width="1" />
+</svg>
